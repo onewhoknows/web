@@ -23,14 +23,25 @@ export const renderer = jsxRenderer(async ({ children }) => {
 
 export const style = css`
   :root {
-    --font-size: 1.86rem;
-    --line-height: 1.5;
     --radius: 0.45rem;
+    --line-height: 1.5;
+    --font-size: 1.86rem;
+    --text-color: #0e1212;
+
     --space: 3rem;
     --space-lite: 1.5rem;
     --space-big: 4.5rem;
     --space-huge: 6.3rem;
-    --max-width: 54rem;
+
+    --easing: ease-in-out;
+    --duration-fast: 120ms;
+    --duration-normal: 300ms;
+    --fast-transition: all var(--duration-fast) var(--easing);
+    --transition: all var(--duration-normal) var(--easing);
+    --prop-transition: var(--duration-normal) var(--easing);
+    --fast-prop-transition: var(--duration-fast) var(--easing);
+
+    --max-width: 57rem;
     --speed: all 0.3s ease;
     --font-family-eb: "EB_Garamond", serif;
     --font-family-cormorant: "Cormorant_Garamond", serif;
@@ -100,7 +111,7 @@ export const style = css`
     src: url("/eb_garamond_variable_font_weight.ttf") format("truetype");
     font-weight: 100 900;
     font-style: normal;
-    font-display: swap;
+    font-display: block;
   }
 
   @font-face {
@@ -108,6 +119,6 @@ export const style = css`
     src: url("/cormorant_garamond_variable_font_weight.ttf") format("truetype");
     font-weight: 100 900;
     font-style: normal;
-    font-display: swap;
+    font-display: block;
   }
 `

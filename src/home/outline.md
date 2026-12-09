@@ -59,3 +59,22 @@
     - Intention
     - Emotion
     - Cognition
+
+# Quote from The Buddha
+- Quote: “Both formerly and now, I teach only suffering and the cessation of suffering.”
+- Translation: The Buddha is only offering a framework for comprehending suffering and ending suffering
+- Source: Alagaddūpama Sutta
+
+# Cause
+- The primary factor that generates a result
+
+# Clinging
+- Clinging causes suffering in the grasp itself (tension), in the fear of loss (anxiety) and in the narrowing of experience (contraction)
+    - Tension
+        - The grasp can get tiring
+    - Fear of Loss
+        - Defending against challenges
+    - Narrowing
+        - Attention contracts around the object
+        - We exclude experiences
+- Clinging causes suffering that is not necessarily dramatic in every moment

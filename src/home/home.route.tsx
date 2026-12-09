@@ -87,7 +87,7 @@ const style = css`
       border: none;
       border-radius: 50%;
       cursor: pointer;
-      transition: background-color 0.15s ease;
+      transition: var(--fast-transition);
       &:hover {
         box-shadow: 0px 10px 9px 1px rgba(0 ,0, 0, 0.33);
         transform: translateY(-0.2rem);
@@ -148,10 +148,10 @@ const style = css`
             padding: 0.9rem 0 0.9rem 3.9rem;
             font-size: 90%;
             line-height: 1.35;
-            color: #4a433c;
+            color: var(--text-color);
             text-decoration: none;
             border-radius: 0.3rem;
-            transition: background-color 0.15s ease;
+            transition: var(--fast-transition);
             &:hover {
               background-color: #e8dfc8;
             }
@@ -173,7 +173,7 @@ const style = css`
 
     .main {
       margin-left: 30rem;
-      transition: margin-left 0.25s ease;
+      transition: var(--transition);
 
       .cover {
         display: flex;
@@ -224,10 +224,10 @@ const style = css`
         h2 {
           font-family: var(--font-family-cormorant);
           font-size: 3rem;
-          font-weight: 500;
+          font-weight: 600;
           line-height: 1.2;
           margin: 0;
-          color: #22302f;
+          color: var(--text-color);
         }
 
         ul {
@@ -238,37 +238,43 @@ const style = css`
           padding: 0;
           list-style: none;
 
-          > li {
+          /* indent: level 1 vs levels 2–5 */
+          > li    { padding-left: 2rem; }
+          li li   { padding-left: 2.4rem; }
+
+          /* shared base for every depth */
+          li {
             position: relative;
-            padding-left: 2rem;
-            color: #3d3528;
+            color: var(--text-color);
             &::before {
               content: "";
               position: absolute;
               left: 0;
-              top: 1.5rem;
-              width: 0.9rem;
-              height: 1px;
-              background-color: #a8842c;
-            }
-
-            ul {
-              padding: 0.9rem 0 0 0.51rem;
-
-              > li {
-                padding-left: 2.4rem;
-                color: #57503f;
-
-                &::before {
-                  top: 1.35rem;
-                  width: 0.5rem;
-                  height: 0.5rem;
-                  border-radius: 50%;
-                  background-color: #b5a17a;
-                }
-              }
             }
           }
+
+          /* odd depths (1, 3, 5) → dash */
+          > li::before,
+          > li > ul > li > ul > li::before,
+          > li > ul > li > ul > li > ul > li > ul > li::before {
+            top: 1.5rem;
+            width: 0.9rem;
+            height: 1px;
+            background-color: #a8842c;
+          }
+
+          /* even depths (2, 4) → circle */
+          > li > ul > li::before,
+          > li > ul > li > ul > li > ul > li::before {
+            top: 1.35rem;
+            width: 0.5rem;
+            height: 0.5rem;
+            border-radius: 50%;
+            background-color: #b5a17a;
+          }
+
+          /* spacing between nested lists at any depth */
+          > li ul { padding: 0.9rem 0 0 0.51rem; }
         }
       }
 
