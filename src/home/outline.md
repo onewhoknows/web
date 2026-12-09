@@ -7,7 +7,7 @@
 # Permanent
 - Not subject to change
 - The same yesterday, today and forever
-- Permanence is what the Buddha asked us to verify, and denied us experiencing, b/c nothing in our objective experience (what we can test & verify) is permanent
+- Permanence is what the Buddha asked us to verify, and denied us experiencing, because nothing in our objective experience (what we can test and verify) is permanent
 - Everything changes
 
 
@@ -30,19 +30,19 @@
   - A flame will not exist once these conditions disperse
   - A flame is dependently arisen
 - All things we’ve experienced dependently arise
-- Nothing we’ve experienced is independent, b/c in order to arise, it depends on conditions
+- Nothing we’ve experienced is independent, because in order to arise, it depends on conditions
 
 
 # Continuity
-- Evolves & has yet to cease
+- Evolves and has yet to cease
 - Buddhism accepts continuity
 
 
 # Spiritual Beings
 - From the Buddha’s perspective, everything changes and we are invited to personally verify this
 - Based on this foundation (change is constant), Buddhism:
-  - Rejects a Soul, Spiritual Beings or God from a permanent perspective, b/c nothing we’ve objectively experienced is permanent
-  - Accepts a Soul, Spiritual Beings or God from a continuity perspective, b/c if we can see them as evolving (changing) then this aligns with the reality we experience 
+  - Rejects a Soul, Spiritual Beings or God from a permanent perspective, because nothing we’ve objectively experienced is permanent
+  - Accepts a Soul, Spiritual Beings or God from a continuity perspective, because if we can see them as evolving (changing) then this aligns with the reality we experience 
 
 
 # Framework
@@ -56,7 +56,7 @@
     - When we have a thought, is there no feeling accompanying it?
     - When we feel an emotion, is there no thought accompanying it?
     - This is first-person verifiable
-- In Pali and Sanskrit, there is no separate word for emotional center and cognitive center b/c the word citta encompasses both
+- In Pali and Sanskrit, there is no separate word for emotional center and cognitive center because the word citta encompasses both
 - Mind: The cognitive dimension
 - Heart: The emotional dimension
 - Heart-mind: A translation of citta that reminds us that thinking and feeling co-arise
@@ -120,7 +120,12 @@
 # The Buddha on Death
 - Quote: "It is by those who are free from greed, desire, fondness, thirst, passion, and craving for sensual pleasures... and for the body... that death is not feared."
 - Thoughts:
-    - The person who fears death has not released their clinging to body, heart-mind and sensual pleasures
+    - The person who fears death has not released their clinging to body, heart-mind, sensual pleasures and views (about the self, about what happens after death, etc.,)
+    - Passion here is unwholesome, a condition for suffering and better translated as:
+        - Lust
+        - Craving
+        - Grasping
+        - Demanding
     - Fear is a symptom of clinging
     - The Buddha is saying, ‘death is feared because of our clinging and that is a suffering condition that we can do something about’
 - Source: Aṅguttara Nikāya
@@ -277,7 +282,7 @@
     - Look at a thought. Watch it arise. Watch it pass. Is it permanent or impermanent?
     - Look for the thinker. When a thought arises, look for the one who is thinking it. Do you find a thinker, or only the thought?
     - After looking and not finding permanence (a permanent thought / thinker), rest in the not-finding. Rest in the open, clear space that remains when the search stops
-- When contact between a sense organ & a sense object stops, so does awareness, example (Deep Sleep):
+- When contact between a sense organ and a sense object stops, so does awareness, example (Deep Sleep):
     - In deep dreamless sleep, there is no awareness of anything
     - When we wake up, awareness arises again, conditioned by wakefulness
     - Awareness is conditioned (deep sleep, anesthesia or a coma are conditions that can stop awareness)
@@ -329,7 +334,7 @@
 - Thoughts:
     - Everything changes, even the suffering we’ve constructed due to clinging
     - This suffering is not random, it is not a punishment and it is not a mystery
-    - It has a cause (clinging) & when we decrease the cause, we decrease the effect (suffering)
+    - It has a cause (clinging) and when we decrease the cause, we decrease the effect (suffering)
 - Source: Pali Canon
 
 
@@ -377,22 +382,22 @@
     - Ethics is the fruit of clear comprehension
 
 
-# Mindfulness, Clear Comprehension & Ethics
+# Mindfulness, Clear Comprehension and Ethics
 - Mindfulness notices
 - Clear comprehension understands
 - Ethics acts
 - If mindfulness is sharp and clear comprehension is present, then ethical action is obvious and spontaneous
 
 
-# Quote from The Buddha
-- Quote: "A bhikkhu (student) lives contemplating the body in the body, ardent, clearly comprehending and mindful, having overcome, in this world, covetousness and grief.”
+# The Buddha on Mindfulness, Clear Comprehension and Ethics
+- Quote: "A bhikkhu (student) lives contemplating the body in the body, ardent, clearly comprehending and mindful, having put away covetousness and displeasure in regard to the world”
 - Translation:
-    - See body as body, not as 'my body'
-    - Be passionate
-    - Be aware of what is happening now without judgment but with discernment (clear comprehension)
-    - Release discord (greed, regret, clinging)
-- Thoughts: The operating manual for Mindfulness & Clear Comprehension
-- Source: Anattalakkhaṇa Sutta
+    - See body as body NOT as 'my body'
+    - Release greed and displeasure (ethical action)
+    - Be aware of what is happening now, without judgment and with discernment (mindfulness + clear comprehension)
+    - Be ardent (wholesome desire, prompt willingness, seeing clearly and acting well)
+- Thoughts: The operating manual for Mindfulness, Clear Comprehension and Ethics
+- Source: Satipaṭṭhāna Sutta
 
 
 # Judgement vs. Discernment
@@ -411,7 +416,7 @@
         - Self Aversion
     - Discernment
         - Clear Seeing
-- Clear Comprehension IS discerning b/c it sees cause and effect clearly w/o judgement
+- Clear Comprehension IS discerning because it sees cause and effect clearly without judgement
 
 
 # Defilements
@@ -444,7 +449,7 @@
         - Extend this awareness to all postures (sitting, standing, walking)
         - Extend the awareness to all of the body’s constituent parts
     - Heart-Mind
-        - Observe thoughts and feelings w/o judgement and w/ discernment
+        - Observe thoughts and feelings without judgement and with discernment
 
 
 # The Buddha on Gratification
@@ -471,7 +476,7 @@
     - “Conditions led us here” (emptiness perspective)
     - “Past cannot change now” (truth / acceptance)
     - “Now cannot change right now” (truth / acceptance)
-    - “I will do my best to aide our future aims” (being skillful w/in the acceptance)
+    - “I will do my best to aide our future aims” (being skillful within the acceptance)
 
 
 # Prayer
@@ -494,13 +499,13 @@
     - Cultivation is the sustained orientation of the heart-mind toward awakening
 
 
-# Awakening, Nirvana, Liberation & Wisdom
+# Awakening, Nirvana, Liberation and Wisdom
 - The realization of Emptiness
-- Mindfulness conditions Awakening, Nirvana, Liberation & Wisdom
+- Mindfulness conditions Awakening, Nirvana, Liberation and Wisdom
 - Mindfulness helps us notice the arising and passing of phenomena
 - Mindfulness helps us notice impermanence 
-- Meditation conditions Awakening, Nirvana, Liberation & Wisdom b/c it’s easier for us to see emptiness consistently, when our heart-mind is steady
-- Awakening, Nirvana, Liberation & Wisdom is the Emptiness Perspective
+- Meditation conditions Awakening, Nirvana, Liberation and Wisdom because it’s easier for us to see emptiness consistently, when our heart-mind is steady
+- Awakening, Nirvana, Liberation and Wisdom is the Emptiness Perspective
 
 
 # The Buddha on Prayer

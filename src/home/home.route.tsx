@@ -210,7 +210,7 @@ const style = css`
           a {
             display: flex;
             gap: 1rem;
-            padding: 0.9rem 0 0.9rem 3.9rem;
+            padding: 0.9rem 0.9rem 0.9rem 3.9rem;
             font-size: 90%;
             line-height: 1.35;
             color: var(--text-color);
