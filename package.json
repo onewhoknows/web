@@ -8,6 +8,7 @@
     "typecheck": "cf workers types && tsc"
   },
   "dependencies": {
+    "@onewhoknows/safe-access": "github:onewhoknows/safe-access#1514bc3c86a5b7238c77eac5f4d16fbec26abf33",
     "hono": "^5.0.0"
   },
   "devDependencies": {

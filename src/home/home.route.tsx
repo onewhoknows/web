@@ -1,0 +1,296 @@
+// web/src/home.route.tsx
+
+import { Hono } from 'hono'
+import { css, Style } from 'hono/css'
+import svgMenu from '@src/menu.html?raw'
+import mdOutline from '@src/home/outline.md?raw'
+import { OutlineList } from '@src/home/OutlineList'
+import { parseOutline } from '@src/home/parseOutline'
+
+
+export default new Hono().get('/', (c) => {
+  const chapters = parseOutline(mdOutline)
+
+  return c.render(
+    <>
+      <title>One Who Knows · Home</title>
+      <Style>{style}</Style>
+
+      <div class="home">
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="true"
+          aria-controls="sidenav"
+          aria-label="Toggle contents"
+        >
+          <span dangerouslySetInnerHTML={{ __html: svgMenu }} aria-hidden="true" />
+        </button>
+
+        <aside id="sidenav" aria-label="Contents">
+          <p class="header">
+            <a href="#top">Contents</a>
+          </p>
+          <ol class="no-scrollbar">
+            {chapters.map((ch) => <>
+              <li key={ch.slug}>
+                <a href={`#${ch.slug}`}>{ch.title}</a>
+              </li>
+            </>)}
+          </ol>
+        </aside>
+
+        <div id="top" class="main">
+          <header class="cover">
+            <h1>One Who Knows</h1>
+            <div class="rule" aria-hidden="true"><span class="mark"></span></div>
+          </header>
+
+          {chapters.map((ch) => <>
+            <section class="chapter" id={ch.slug} key={ch.slug}>
+              <header>
+                <h2>{ch.title}</h2>
+                <div class="rule" aria-hidden="true"><span class="mark"></span></div>
+              </header>
+
+              <OutlineList items={ch.items} />
+            </section>
+          </>)}
+
+          <footer>
+            <div class="rule" aria-hidden="true"><span class="mark"></span></div>
+            <p class="mark">One Who Knows</p>
+          </footer>
+        </div>
+      </div>
+    </>
+  )
+})
+
+
+const style = css`
+  .home {
+    .nav-toggle {
+      position: fixed;
+      top: 1.8rem;
+      left: 2.31rem;
+      z-index: 30;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 3.6rem;
+      height: 3.6rem;
+      padding: 0;
+      background-color: var(--green-bg-color);
+      background-image: var(--green-bg-image);
+      color: #e8dfc8;
+      border: none;
+      border-radius: 50%;
+      cursor: pointer;
+      transition: background-color 0.15s ease;
+      &:hover {
+        box-shadow: 0px 10px 9px 1px rgba(0 ,0, 0, 0.33);
+        transform: translateY(-0.2rem);
+      }
+      &:active {
+        transform: translateY(0) scale(0.98);
+        box-shadow: 0px 9px 3px 0 rgba(0 ,0, 0, 0.33);
+      }
+
+      svg,
+      span {
+        width: 2.1rem;
+        height: 2.1rem;
+      }
+    }
+
+    #sidenav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 20;
+      display: flex;
+      flex-direction: column;
+      width: 30rem;
+      height: 100vh;
+      background-color: #f2ebda;
+      border-right: 1px solid #ddd2bd;
+
+      .header {
+        font-size: 81%;
+        letter-spacing: 0.3rem;
+        padding: 0.9rem 0 0 7.2rem;
+        font-weight: 500;
+
+        a {
+          color: #a8842c;
+          text-decoration: none;
+          text-transform: uppercase;
+        }
+      }
+
+      ol {
+        counter-reset: nav;
+        display: flex;
+        flex-direction: column;
+        gap: 0.1rem;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        overflow-y: auto;
+
+        li {
+          counter-increment: nav;
+
+          a {
+            display: flex;
+            gap: 1rem;
+            padding: 0.9rem 0 0.9rem 3.9rem;
+            font-size: 90%;
+            line-height: 1.35;
+            color: #4a433c;
+            text-decoration: none;
+            border-radius: 0.3rem;
+            transition: background-color 0.15s ease;
+            &:hover {
+              background-color: #e8dfc8;
+            }
+            &:focus-visible {
+              outline: 1px solid #a8842c;
+              outline-offset: 1px;
+            }
+            &::before {
+              content: counter(nav);
+              flex-shrink: 0;
+              min-width: 2rem;
+              color: #a8842c;
+              font-variant-numeric: tabular-nums;
+            }
+          }
+        }
+      }
+    }
+
+    .main {
+      margin-left: 30rem;
+      transition: margin-left 0.25s ease;
+
+      .cover {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+        padding: 10.4rem 3.2rem 7.2rem;
+        text-align: center;
+        color: #efe6d2;
+        background-color: var(--green-bg-color);
+        background-image: var(--green-bg-image);
+        border-bottom: 2px solid #a8842c;
+
+        h1 {
+          font-family: var(--font-family-cormorant);
+          font-size: 5.6rem;
+          font-weight: 500;
+          line-height: 1.02;
+          letter-spacing: 0.02rem;
+          color: #f4ecda;
+          margin: 0;
+        }
+      }
+
+      .chapter {
+        display: flex;
+        flex-direction: column;
+        gap: 2.4rem;
+        padding: 6.4rem 3.2rem;
+        scroll-margin-top: -4.8rem;
+        max-width: var(--max-width);
+        margin: 0 auto;
+        &:first-of-type {
+          padding-top: 8rem;
+        }
+        &:last-of-type {
+          padding-bottom: 9.6rem;
+        }
+
+        header {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          gap: 1.4rem;
+          text-align: center;
+        }
+
+        h2 {
+          font-family: var(--font-family-cormorant);
+          font-size: 3rem;
+          font-weight: 500;
+          line-height: 1.2;
+          margin: 0;
+          color: #22302f;
+        }
+
+        ul {
+          display: flex;
+          flex-direction: column;
+          gap: 1.2rem;
+          margin: 0;
+          padding: 0;
+          list-style: none;
+
+          > li {
+            position: relative;
+            padding-left: 2rem;
+            color: #3d3528;
+            &::before {
+              content: "";
+              position: absolute;
+              left: 0;
+              top: 1.5rem;
+              width: 0.9rem;
+              height: 1px;
+              background-color: #a8842c;
+            }
+
+            ul {
+              padding: 0.9rem 0 0 0.51rem;
+
+              > li {
+                padding-left: 2.4rem;
+                color: #57503f;
+
+                &::before {
+                  top: 1.35rem;
+                  width: 0.5rem;
+                  height: 0.5rem;
+                  border-radius: 50%;
+                  background-color: #b5a17a;
+                }
+              }
+            }
+          }
+        }
+      }
+
+      footer {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1.6rem;
+        padding: 7.2rem 3.2rem 9.6rem;
+        text-align: center;
+        color: #aebbb1;
+        background-color: #1c2a26;
+        border-top: 2px solid #a8842c;
+
+        .mark {
+          font-size: 81%;
+          letter-spacing: 0.3rem;
+          text-transform: uppercase;
+          color: #c9a24a;
+          margin: 0;
+        }
+      }
+    }
+  }
+`
