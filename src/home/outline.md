@@ -1,6 +1,8 @@
+
 # Foundation
 - The Buddha did not ask for blind belief
 - The Buddha asked us to observe our experience and see if we can find anything permanent
+
 
 # Permanent
 - Not subject to change
@@ -8,14 +10,17 @@
 - Permanence is what the Buddha asked us to verify, and denied us experiencing, b/c nothing in our objective experience (what we can test & verify) is permanent
 - Everything changes
 
+
 # Change
 - Galaxies spin
 - Beings evolve
 - Everything vibrates
 - From our objective reality perspective, everything changes
 
+
 # Condition
 - A condition is any factor that supports something happening
+
 
 # Dependently Arisen
 - Things arise, when their conditions come together
@@ -27,9 +32,11 @@
 - All things we’ve experienced dependently arise
 - Nothing we’ve experienced is independent, b/c in order to arise, it depends on conditions
 
+
 # Continuity
 - Evolves & has yet to cease
 - Buddhism accepts continuity
+
 
 # Spiritual Beings
 - From the Buddha’s perspective, everything changes and we are invited to personally verify this
@@ -37,10 +44,12 @@
   - Rejects a Soul, Spiritual Beings or God from a permanent perspective, b/c nothing we’ve objectively experienced is permanent
   - Accepts a Soul, Spiritual Beings or God from a continuity perspective, b/c if we can see them as evolving (changing) then this aligns with the reality we experience 
 
+
 # Framework
 - The Buddha did not build a spiritual framework based on metaphysical claims about things we cannot verify
 - The Buddha built a spiritual framework based on what we all can observe and agree upon (change, impermanence, dependent arising)
 - The framework is practical and verifiable
+
 
 # Heart-mind
 - Thinking and feeling co-arise and condition each other
@@ -60,13 +69,16 @@
     - Emotion
     - Cognition
 
+
 # The Buddha on Suffering
 - Quote: “Both formerly and now, I teach only suffering and the cessation of suffering.”
 - Translation: The Buddha is only offering a framework for comprehending suffering and ending suffering
 - Source: Alagaddūpama Sutta
 
+
 # Cause
 - The primary factor that generates a result
+
 
 # Clinging
 - Clinging causes suffering in the grasp itself (tension), in the fear of loss (anxiety) and in the narrowing of experience (contraction)
@@ -78,6 +90,7 @@
         - Attention contracts around the object
         - We exclude experiences
 - Clinging causes suffering that is not necessarily dramatic in every moment
+
 
 # Clinging vs. Commitment
 - Posture
@@ -103,6 +116,7 @@
         - Peace
         - “I did my best”
 
+
 # The Buddha on Death
 - Quote: "It is by those who are free from greed, desire, fondness, thirst, passion, and craving for sensual pleasures... and for the body... that death is not feared."
 - Thoughts:
@@ -110,6 +124,7 @@
     - Fear is a symptom of clinging
     - The Buddha is saying, ‘death is feared because of our clinging and that is a suffering condition that we can do something about’
 - Source: Aṅguttara Nikāya
+
 
 # Clinging Examples
 - The Ice Cream Cone:
@@ -151,6 +166,7 @@
         - We appreciate their perspective
         - We move on
 
+
 # Conventional Truth
 - Things appear, they function and they matter
 - Examples:
@@ -158,45 +174,57 @@
     - Suffering
     - Compassion
 
+
 # Ultimate Truth
 - Nothing we’ve objectively experienced is permanent (including our suffering)
+
 
 # Emptiness 
 - The Middle Way between the Conventional Truth and the Ultimate Truth
 - All is real AND All is impermanent
+
 
 # Process
 - Appears continuous
 - A process includes no permanent underlying thing
 - Series of momentary events
 
+
 # The Buddha on the Middle Way
-- Quote: "To declare that the one who acts is the one who experiences the result is to fall into the eternalist view. To declare that one acts and another experiences the result is to fall into the annihilationist view. Teaching the essence, teaching the dharma, I avoid these two extremes. Keeping to the Middle Way, I teach the dharma, namely: When this is, that is; this arising, that arises."
+- Quote: 
+    - Student: “Is the one who acts the one who experiences the result?”
+    - The Buddha: "That is not to be declared"
+    - Student: "Is it that one acts and another experiences the result?"
+    - The Buddha:
+        - "That is not to be declared"
+        - "To declare that the one who acts is the one who experiences the result is to fall into the eternalist view. To declare that one acts and another experiences the result is to fall into the annihilationist view. Teaching the essence, teaching the dharma, I avoid these two extremes. Keeping to the Middle Way, I teach the dharma, namely: When this is, that is; this arising, that arises."
 - Translation:
-    - To say ‘the same person who acts also experiences the result’ is eternalism (the belief in a permanent self)
-    - To say ‘one person acts and a different person experiences the result’ is annihilationism (the belief that nothing matters because it all ends)
-    - I avoid both extremes
-    - I teach the Middle Way: when this condition is present, that result arises.
-    - This is how suffering originates, and this is how suffering ceases
-- Thoughts:
-    - Emptiness is not nothingness
-    - Impermanence is not nothingness
-    - Emptiness is the absence of a permanent core, within a real, functioning, causal process
-    - The Buddha's Middle Way avoids eternalism and annihilationism
-    - Dependent origination is the Middle Way: things arise from conditions, pass away when conditions cease, and continue as a causal stream, without any permanent self behind them
-        - The Buddha used conventional language ("I", "you", "person", "suffering", etc.,) to point to the ultimate truth (impermanence)
-        - The Two Truths are not two separate realities
-        - The Two Truths are two ways of seeing the same reality
-        - The conventional truth is:
-            - Things appear, function, and matter
-            - People suffer
-            - Compassion is real
-        - The ultimate truth is:
-            - Nothing is permanent
-            - Everything is dependently arisen
-            - There is no fixed self behind the process
-        - When we hold the conventional and the ultimate together, we are walking the Middle Way
+    - To say "the same person who acts is the same person who experiences the result" requires that there be a stable, continuous entity that persists from the moment of action to the moment of consequence
+        - It requires that "the one who acts" and "the one who experiences" be identical (the same self, unchanged across time)
+        - This is precisely the eternalist view: the belief in a permanent, unchanging self (ātman) that remains the same through life, death, and rebirth
+        - The Buddha rejects eternalism because nothing we have objectively experienced is permanent
+        - There is no stable entity that moves from action to result
+        - The body changes, the mind changes, the person who acted yesterday is not the same person experiencing today
+        - Conventionally yes, ultimately, no
+    - The opposite view says: 'The actor and the experiencer are completely different people. One person does the deed an someone else reaps the consequence'
+        - This is the annihilationist view (ucchedavāda): the belief that the self is destroyed at death, that there is no continuity and that the person who acted ceases and a wholly unrelated person arises to experience the result
+        - The Buddha rejects annihilationism too, because it destroys causal continuity
+        - If the actor and the experiencer are entirely different, then moral responsibility is incoherent
+        - Why should I care about the consequences of my actions if "I" will not experience them?
+        - Annihilationism leads to nihilism and moral irresponsibility
+    - Both eternalism and annihilationism assume that there is a self, either a permanent one or a destroyed one
+    - The Buddha's answer is dependent arising
+        - He does not say the actor and experiencer are the same
+        - He does not say the actor and experiencer are different
+        - He says: "When this is, that is; this arising, that arises."
+            - The relationship between action and consequence is not one of identity (the same self)
+            - The relationship between action and consequence is not one of difference (a different self)
+            - The relationship between action and consequence is one of conditionality
+            - A process arises conditioned by a previous process
+            - There is causal continuity, the stream flows, but there is no permanent entity that travels from action to result
+            - The Middle Way preserves moral responsibility without positing a permanent self
 - Source: Saṁyuktāgama
+
 
 # Self and Other
 - The aim is NOT no walls (boundaries)
@@ -225,6 +253,7 @@
         - Clinging release helps us decrease OUR and THEIR suffering
         - Clinging release helps us decrease suffering
 
+
 # Consciousness / Awareness 
 - Consciousness and awareness are processes (events of knowing that arise and pass) and not two separate things in early Buddhism
 - Consciousness is dependently arisen by:
@@ -237,9 +266,11 @@
     - When a thought appears: the "thought-knowing" is cognizing
 - The activity of knowing that something is present
 
+
 # Ego
 - A process of identification that latches onto the body and/or heart-mind
 - The Buddha taught that impermanence is all that we’ve objectively experienced and what we call a "self" or "ego" is not a permanent, independent entity
+
 
 # Impermanent Consciousness
 - These are not metaphysical claims. They are invitations to look.
@@ -258,6 +289,7 @@
         - Inhale: I am real
         - Exhale: I am impermanent
 
+
 # Consciousness and Body
 - Mutual conditioning
     - The body conditions consciousness
@@ -266,6 +298,7 @@
     - Consciousness conditions the body
         - Attention conditions what our senses pick up
         - Mental states condition our physical states (stress, peace, etc.)
+
 
 # Compassion Components
 - Aware of Suffering
@@ -277,12 +310,14 @@
     - Incorrect: “I must save them” (grasping)
     - Correct: “I will do my best” (non-grasping)
 
+
 # Emptiness Perspective Leads to Compassion
 - Decreasing our clinging, gives us space and energy to:
     - Increasing our suffering awareness
     - Do our best to help alleviate that suffering
     - Be Compassionate
 - Thought Progression: Self is a process ➡️ Self is not permanent ➡️ Suffering is a real experience ➡️ I see suffering ➡️ I see emptiness ➡️ I decrease clinging ➡️ I increase compassion ➡️ Self is a process
+
 
 # The Buddha on Change
 - Quote: “When this is, that is. From the arising of this comes the arising of that. When this isn't, that isn't. From the cessation of this comes the cessation of that.”
@@ -297,10 +332,12 @@
     - It has a cause (clinging) & when we decrease the cause, we decrease the effect (suffering)
 - Source: Pali Canon
 
+
 # Meditation / Concentration
 - Meditation is cultivation of attention, concentration and insight
 - A scattered heart-mind is restless and anxious, concentration calms the heart-mind, making it pliable, still, and capable of seeing clearly
 - Meditation conditions peace
+
 
 # Ethics
 - Ethics (noun) / Ethical action (verb) is deliberate conduct that is aligned with moral principles
@@ -311,6 +348,7 @@
     - Meditation helps reveal the heart-mind’s unconscious movements
     - Meditation clears the heart-mind so we can see the ethical weight of our actions in real time
 - Ethics conditions peace
+
 
 # Mindfulness
 - Mindfulness is remembering to be aware of body and heart-mind objects (thoughts, feelings, intentions, etc.,)
@@ -323,6 +361,7 @@
 - Mindfulness is the deliberate decision to pay attention to what is arising in consciousness
 - Mindfulness helps us perceive thoughts and self-concepts as transient processes
 - Mindfulness helps us see experiences clearly
+
 
 # Clear Comprehension
 - Clear comprehension is understanding the significance of what is noticed
@@ -337,11 +376,13 @@
     - When we see clearly that an action is beneficial, we do it
     - Ethics is the fruit of clear comprehension
 
+
 # Mindfulness, Clear Comprehension & Ethics
 - Mindfulness notices
 - Clear comprehension understands
 - Ethics acts
 - If mindfulness is sharp and clear comprehension is present, then ethical action is obvious and spontaneous
+
 
 # Quote from The Buddha
 - Quote: "A bhikkhu (student) lives contemplating the body in the body, ardent, clearly comprehending and mindful, having overcome, in this world, covetousness and grief.”
@@ -352,6 +393,7 @@
     - Release discord (greed, regret, clinging)
 - Thoughts: The operating manual for Mindfulness & Clear Comprehension
 - Source: Anattalakkhaṇa Sutta
+
 
 # Judgement vs. Discernment
 - Stance
@@ -371,6 +413,7 @@
         - Clear Seeing
 - Clear Comprehension IS discerning b/c it sees cause and effect clearly w/o judgement
 
+
 # Defilements
 - Mental states that obscure the heart-mind
     - Greed
@@ -381,6 +424,7 @@
     - Delusion
         - Not seeing clearly
 
+
 # Tathāgatagarbha
 - Buddha-nature
 - When our heart-mind is quiet and defilements are suspended, what remains?
@@ -389,6 +433,7 @@
 - Invitation to verify this first-person
     - By mindfully observing the impermanent, dependently arisen nature of all mental and physical phenomena, the obscurations that hide the Buddha-nature are gradually removed
     - Mindfulness is the practice that reveals this innate potential
+
 
 # Mindfulness Practice
 - The Buddha suggests contemplating the following not as permanent things but as impermanent processes:
@@ -401,6 +446,7 @@
     - Heart-Mind
         - Observe thoughts and feelings w/o judgement and w/ discernment
 
+
 # The Buddha on Gratification
 - Quote: "When one dwells contemplating gratification in things that can be clung to, craving increases. With craving as condition, clinging comes to be.”
 - Translation:
@@ -411,9 +457,11 @@
     - "Observe when pleasant thoughts lead to suffering” is the practice
 - Source: Pali Canon
 
+
 # Intuition
 - The flash of direct understanding that occurs when mindfulness and clear comprehension are sharp and unified
 - Mindfulness is the attention, clear comprehension is the understanding and intuition is the direct perception that arises when the two are cultivated together
+
 
 # Middle Way Acceptance
 - Acceptance of what is + Effort to change what can be changed
@@ -425,6 +473,7 @@
     - “Now cannot change right now” (truth / acceptance)
     - “I will do my best to aide our future aims” (being skillful w/in the acceptance)
 
+
 # Prayer
 - Prayer is the act of planting a seed of intention
 - The Buddha did not teach prayer as a petition to an external power
@@ -432,6 +481,7 @@
 - Prayer is about transforming the one who prays
 - Reminding oneself of one's deepest values
 - Aligning the heart-mind with the qualities one seeks to embody
+
 
 # Cultivation
 - Cultivation is the sustained, gradual development of the heart-mind through repeated practice
@@ -443,6 +493,7 @@
     - Cultivation is not a single act
     - Cultivation is the sustained orientation of the heart-mind toward awakening
 
+
 # Awakening, Nirvana, Liberation & Wisdom
 - The realization of Emptiness
 - Mindfulness conditions Awakening, Nirvana, Liberation & Wisdom
@@ -450,6 +501,7 @@
 - Mindfulness helps us notice impermanence 
 - Meditation conditions Awakening, Nirvana, Liberation & Wisdom b/c it’s easier for us to see emptiness consistently, when our heart-mind is steady
 - Awakening, Nirvana, Liberation & Wisdom is the Emptiness Perspective
+
 
 # The Buddha on Prayer
 - Quote: “Just as the dawn is the forerunner and harbinger of the sunrise, so too, right view, is the forerunner and harbinger of skillful qualities.”
@@ -464,6 +516,7 @@
     - The prayer is the sign that the cultivated life is coming
 - Source: Pubbaṅgamasutta
 
+
 # Prayer Practice
 - The most basic Buddhist prayer is the aspiration for the welfare of all beings:
     - "May all beings find peace"
@@ -473,9 +526,11 @@
     - Inhale: I am awakened
     - Exhale: All is impermanent
 
+
 # Budh
 - To know
 - To wake up
+
 
 # Buddha
 - Awakened One
