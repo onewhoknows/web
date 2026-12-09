@@ -2,6 +2,7 @@
 
 import { css, Style } from 'hono/css'
 import { jsxRenderer } from 'hono/jsx-renderer'
+import { Script } from 'vite-ssr-components/hono'
 
 
 export const renderer = jsxRenderer(async ({ children }) => {
@@ -9,8 +10,13 @@ export const renderer = jsxRenderer(async ({ children }) => {
     <html>
       <head>
         <Style>{style}</Style>
+        <meta charset="UTF-8" />
+        <link rel="icon" href="/favicon.ico" />
+        <meta name="theme-color" content="#F9FBF9" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
         <link rel="preload" as="font" href="/eb_garamond_variable_font_weight.ttf" type="font/ttf" crossorigin="anonymous"></link>
         <link rel="preload" as="font" href="/cormorant_garamond_variable_font_weight.ttf" type="font/ttf" crossorigin="anonymous"></link>
+        <Script src='/src/lib/run-directives.ts' />
       </head>
 
       <body>

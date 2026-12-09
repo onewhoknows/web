@@ -2,11 +2,12 @@
 
 import { Hono } from 'hono'
 import { css, Style } from 'hono/css'
-import svgMenu from '@src/menu.html?raw'
+// import svgMenu from '@src/svg/menu.html?raw'
+import svgMenu from '@src/svg/favicon.html?raw'
 import mdOutline from '@src/home/outline.md?raw'
 import { OutlineList } from '@src/home/OutlineList'
 import { parseOutline } from '@src/home/parseOutline'
-
+import { bindHome } from '@onewhoknows/directives/compiled'
 
 export default new Hono().get('/', (c) => {
   const chapters = parseOutline(mdOutline)
@@ -16,21 +17,21 @@ export default new Hono().get('/', (c) => {
       <title>One Who Knows · Home</title>
       <Style>{style}</Style>
 
-      <div class="home">
+      <div data-directive={bindHome()} data-support-transition={false} data-is-sidenav-visible={false} data-is-visible={false} id="home">
         <button
-          class="nav-toggle"
+          id="nav-toggle"
           type="button"
-          aria-expanded="true"
+          aria-expanded="false"
           aria-controls="sidenav"
           aria-label="Toggle contents"
         >
           <span dangerouslySetInnerHTML={{ __html: svgMenu }} aria-hidden="true" />
         </button>
 
-        <aside id="sidenav" aria-label="Contents">
-          <p class="header">
-            <a href="#top">Contents</a>
-          </p>
+        <aside id="sidenav" aria-label="Outline sections navigation">
+          <header>
+            <a href="#main">Outline</a>
+          </header>
           <ol class="no-scrollbar">
             {chapters.map((ch) => <>
               <li key={ch.slug}>
@@ -40,7 +41,7 @@ export default new Hono().get('/', (c) => {
           </ol>
         </aside>
 
-        <div id="top" class="main">
+        <div id="main">
           <header class="cover">
             <h1>One Who Knows</h1>
             <div class="rule" aria-hidden="true"><span class="mark"></span></div>
@@ -69,11 +70,58 @@ export default new Hono().get('/', (c) => {
 
 
 const style = css`
-  .home {
-    .nav-toggle {
-      position: fixed;
+  #home {
+    position: relative;
+    display: flex;
+    height: 100vh;
+    height: 100dvh;
+    overflow: hidden;
+    transition: all 600ms var(--easing);
+    /* data-is-visible */
+    &[data-is-visible="true"] {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    &[data-is-visible="false"] {
+      opacity: 0;
+      transform: translateY(-3rem);
+    }
+    /* data-is-sidenav-visible */
+    &[data-is-sidenav-visible="true"] {
+      #nav-toggle {
+        left: 2.31rem;
+      }
+    }
+    &[data-is-sidenav-visible="false"] {
+      #sidenav {
+        margin-left: calc(-30rem - 1px); /* width + 1px right border, so nothing peeks out */
+      }
+      #nav-toggle {
+        left: 0.93rem;
+
+        svg {
+          transform: rotate(-360deg);
+        }
+      }
+    }
+    /* data-support-transition */
+    &[data-support-transition="true"] {
+      #main,
+      #sidenav,
+      #nav-toggle  {
+        transition: var(--transition);
+      }
+    }
+    &[data-support-transition="false"] {
+      #sidenav,
+      #nav-toggle {
+        transition: none;
+      }
+    }
+
+    #nav-toggle {
+      position: absolute;
       top: 1.8rem;
-      left: 2.31rem;
       z-index: 30;
       display: flex;
       align-items: center;
@@ -87,7 +135,6 @@ const style = css`
       border: none;
       border-radius: 50%;
       cursor: pointer;
-      transition: var(--fast-transition);
       &:hover {
         box-shadow: 0px 10px 9px 1px rgba(0 ,0, 0, 0.33);
         transform: translateY(-0.2rem);
@@ -102,25 +149,35 @@ const style = css`
         width: 2.1rem;
         height: 2.1rem;
       }
+
+      svg {
+        transition: var(--transition);
+      }
     }
 
+    /* ---------- sidenav (own scroll column) ---------- */
+
     #sidenav {
-      position: fixed;
-      top: 0;
-      left: 0;
+      position: relative;
       z-index: 20;
       display: flex;
       flex-direction: column;
+      flex: 0 0 auto;
       width: 30rem;
-      height: 100vh;
+      height: 100%;
+      min-height: 0;
+      overflow: hidden; /* clip the <ol> scroll region */
       background-color: #f2ebda;
       border-right: 1px solid #ddd2bd;
+      transition: var(--transition);
 
-      .header {
+      header {
+        flex: 0 0 auto;
         font-size: 81%;
         letter-spacing: 0.3rem;
-        padding: 0.9rem 0 0 7.2rem;
+        padding: 2.22rem 0 0 7.2rem;
         font-weight: 500;
+        margin-bottom: var(--space-lite);
 
         a {
           color: #a8842c;
@@ -130,6 +187,13 @@ const style = css`
       }
 
       ol {
+        /* this is the scroll region: header stays, items scroll */
+        flex: 1 1 auto;
+        min-height: 0;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        scrollbar-gutter: stable;
+
         counter-reset: nav;
         display: flex;
         flex-direction: column;
@@ -137,7 +201,6 @@ const style = css`
         margin: 0;
         padding: 0;
         list-style: none;
-        overflow-y: auto;
 
         li {
           counter-increment: nav;
@@ -171,16 +234,22 @@ const style = css`
       }
     }
 
-    .main {
-      margin-left: 30rem;
-      transition: var(--transition);
+    /* ---------- main (own scroll column) ---------- */
+
+    #main {
+      flex: 1 1 auto;
+      min-width: 0;
+      height: 100%;
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      scroll-behavior: smooth;
 
       .cover {
         display: flex;
         flex-direction: column;
         align-items: center;
         gap: 2rem;
-        padding: 10.4rem 3.2rem 7.2rem;
+        padding: 10.4rem 0 7.2rem 0;
         text-align: center;
         color: #efe6d2;
         background-color: var(--green-bg-color);
@@ -189,12 +258,16 @@ const style = css`
 
         h1 {
           font-family: var(--font-family-cormorant);
-          font-size: 5.6rem;
+          font-size: 5.7rem;
           font-weight: 500;
           line-height: 1.02;
           letter-spacing: 0.02rem;
           color: #f4ecda;
           margin: 0;
+
+          @media(max-width: 450px) {
+            font-size: 5.1rem;
+          }
         }
       }
 
@@ -203,7 +276,7 @@ const style = css`
         flex-direction: column;
         gap: 2.4rem;
         padding: 6.4rem 3.2rem;
-        scroll-margin-top: -4.8rem;
+        scroll-margin-top: 0;
         max-width: var(--max-width);
         margin: 0 auto;
         &:first-of-type {
@@ -296,6 +369,19 @@ const style = css`
           color: #c9a24a;
           margin: 0;
         }
+      }
+    }
+
+    /* ---------- small screens: sidenav overlays main ---------- */
+
+    @media (max-width: 780px) {
+      #sidenav {
+        position: absolute;
+        top: 0;
+        left: 0;
+        height: 100%;
+        z-index: 25;
+        box-shadow: 0 0 4rem rgba(0, 0, 0, 0.2);
       }
     }
   }

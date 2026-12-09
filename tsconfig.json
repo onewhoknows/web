@@ -13,13 +13,17 @@
       "vite/client"
     ],
     "lib": [
-      "ESNext"
+      "DOM",
+      "ESNext",
     ],
     "jsx": "react-jsx",
     "jsxImportSource": "hono/jsx",
     "paths": {
       "@src/*": [
         "./src/*"
+      ],
+      "@onewhoknows/directives/compiled": [
+        "./.directives/index"
       ],
     }
   },

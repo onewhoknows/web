@@ -8,8 +8,10 @@
     "typecheck": "cf workers types && tsc"
   },
   "dependencies": {
-    "@onewhoknows/safe-access": "github:onewhoknows/safe-access#1514bc3c86a5b7238c77eac5f4d16fbec26abf33",
-    "hono": "^5.0.0"
+    "@onewhoknows/directives": "github:onewhoknows/directives#5f21dcdc00e23a33c63db7ef0903e623ce428d2c",
+    "@onewhoknows/dom": "github:onewhoknows/dom#6359273a55ee6c937de35b116d1a722278743aab",
+    "hono": "^5.0.0",
+    "vite-ssr-components": "^0.9.0"
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "^2.0.0-rc.10",
