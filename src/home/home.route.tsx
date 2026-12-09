@@ -2,8 +2,7 @@
 
 import { Hono } from 'hono'
 import { css, Style } from 'hono/css'
-// import svgMenu from '@src/svg/menu.html?raw'
-import svgMenu from '@src/svg/favicon.html?raw'
+import svgWheel from '@src/svg/wheel.html?raw'
 import mdOutline from '@src/home/outline.md?raw'
 import { OutlineList } from '@src/home/OutlineList'
 import { parseOutline } from '@src/home/parseOutline'
@@ -11,11 +10,16 @@ import { bindHome } from '@onewhoknows/directives/compiled'
 
 export default new Hono().get('/', (c) => {
   const chapters = parseOutline(mdOutline)
+  const description = 'An outline about The Buddha\'s teachings'
 
   return c.render(
     <>
       <title>One Who Knows · Home</title>
       <Style>{style}</Style>
+      <meta property="og:url" content="https:/shastatrades.org" />
+      <meta property="og:image" content="https://onewhoknows.org/og-home.webp" />
+      <meta property="og:description" content={description} />
+      <meta name="description" content={description} />
 
       <div data-directive={bindHome()} data-support-transition={false} data-is-sidenav-visible={false} data-is-visible={false} id="home">
         <button
@@ -25,12 +29,12 @@ export default new Hono().get('/', (c) => {
           aria-controls="sidenav"
           aria-label="Toggle contents"
         >
-          <span dangerouslySetInnerHTML={{ __html: svgMenu }} aria-hidden="true" />
+          <span dangerouslySetInnerHTML={{ __html: svgWheel }} aria-hidden="true" />
         </button>
 
         <aside id="sidenav" aria-label="Outline sections navigation">
           <header>
-            <a href="#main">Outline</a>
+            <a href="#cover">Outline</a>
           </header>
           <ol class="no-scrollbar">
             {chapters.map((ch) => <>
@@ -42,7 +46,7 @@ export default new Hono().get('/', (c) => {
         </aside>
 
         <div id="main">
-          <header class="cover">
+          <header id="cover">
             <h1>One Who Knows</h1>
             <div class="rule" aria-hidden="true"><span class="mark"></span></div>
           </header>
@@ -155,8 +159,6 @@ const style = css`
       }
     }
 
-    /* ---------- sidenav (own scroll column) ---------- */
-
     #sidenav {
       position: relative;
       z-index: 20;
@@ -234,8 +236,6 @@ const style = css`
       }
     }
 
-    /* ---------- main (own scroll column) ---------- */
-
     #main {
       flex: 1 1 auto;
       min-width: 0;
@@ -244,7 +244,7 @@ const style = css`
       overscroll-behavior: contain;
       scroll-behavior: smooth;
 
-      .cover {
+      #cover {
         display: flex;
         flex-direction: column;
         align-items: center;
@@ -306,14 +306,14 @@ const style = css`
         ul {
           display: flex;
           flex-direction: column;
-          gap: 1.2rem;
+          gap: 0;
           margin: 0;
           padding: 0;
           list-style: none;
 
           /* indent: level 1 vs levels 2–5 */
-          > li    { padding-left: 2rem; }
-          li li   { padding-left: 2.4rem; }
+          > li    { padding-left: 1.8rem; }
+          li li   { padding-left: 1.8rem; }
 
           /* shared base for every depth */
           li {
@@ -347,7 +347,7 @@ const style = css`
           }
 
           /* spacing between nested lists at any depth */
-          > li ul { padding: 0.9rem 0 0 0.51rem; }
+          > li ul { padding: 0 0 0 0.51rem; }
         }
       }
 
@@ -363,16 +363,14 @@ const style = css`
         border-top: 2px solid #a8842c;
 
         .mark {
+          margin: 0;
           font-size: 81%;
           letter-spacing: 0.3rem;
           text-transform: uppercase;
           color: #c9a24a;
-          margin: 0;
         }
       }
     }
-
-    /* ---------- small screens: sidenav overlays main ---------- */
 
     @media (max-width: 780px) {
       #sidenav {
