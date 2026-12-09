@@ -11,11 +11,11 @@ export default defineConfig({
     triggers: [
       triggers.fetch({
         "pattern": "onewhoknows.org/*",
-        "zone": "f49bdf2342d9069262d4884514c3e8b2"
+        "zone": "onewhoknows.org"
       }),
       triggers.fetch({
         "pattern": "www.onewhoknows.org/*",
-        "zone": "f49bdf2342d9069262d4884514c3e8b2"
+        "zone": "onewhoknows.org"
       }),
     ],
     env: {
