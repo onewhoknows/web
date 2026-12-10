@@ -5,8 +5,8 @@ import { css, Style } from 'hono/css'
 import chapters from '@src/home/outline.json'
 import svgWheel from '@src/svg/wheel.html?raw'
 import svgClose from '@src/svg/close.html?raw'
+import { ChapterUL } from '@src/home/ChapterUL'
 import svgSearch from '@src/svg/search.html?raw'
-import { OutlineList } from '@src/home/OutlineList'
 import { bindHome } from '@onewhoknows/directives/compiled'
 
 
@@ -68,7 +68,7 @@ export default new Hono().get('/', (c) => {
                 <div class="rule" aria-hidden="true"><span class="mark"></span></div>
               </header>
 
-              <OutlineList items={ch.listItems} />
+              <ChapterUL listItems={ch.listItems} />
             </section>
           </>)}
 
@@ -295,7 +295,7 @@ const style = css`
       transition: var(--transition);
 
       a {
-        color: #efe6d2;
+        color: white;
         text-decoration: none;
       }
     }
@@ -313,7 +313,7 @@ const style = css`
 
       header {
         flex: 0 0 auto;
-        font-size: 120%;
+        font-size: 96%;
         letter-spacing: 0.3rem;
         padding: 1.59rem 0 0 6.9rem;
         font-weight: 500;
