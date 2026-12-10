@@ -338,7 +338,7 @@ const style = css`
         flex-direction: column;
         gap: 2.4rem;
         padding: 6.4rem 3.2rem;
-        scroll-margin-top: 0;
+        scroll-margin-top: var(--space-lite);
         max-width: var(--max-width);
         margin: 0 auto;
         &:first-of-type {
