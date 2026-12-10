@@ -70,12 +70,6 @@
     - Cognition
 
 
-# The Buddha on Suffering
-- Quote: “Both formerly and now, I teach only suffering and the cessation of suffering.”
-- Translation: The Buddha is only offering a framework for comprehending suffering and ending suffering
-- Source: Alagaddūpama Sutta
-
-
 # Cause
 - The primary factor that generates a result
 
