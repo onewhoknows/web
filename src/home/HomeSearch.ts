@@ -8,6 +8,7 @@ export class HomeSearch {
   main: HTMLDivElement
   home: HTMLDivElement
   navList: HTMLOListElement
+  belowCover: HTMLDivElement
   searchInput: HTMLInputElement
   index: ChapterSearchIndex[] = []
   searchTimer: number | null = null
@@ -23,6 +24,7 @@ export class HomeSearch {
     this.home = home
     this.navList = navList
     this.searchInput = searchInput
+    this.belowCover = query<HTMLDivElement>('#below-cover').root(this.main).one()
     this.#initSearch(chapters)
   }
 
@@ -68,6 +70,7 @@ export class HomeSearch {
     this.searchTimer = window.setTimeout(() => {
       this.searchTimer = null
       this.applySearch(this.searchInput.value)
+      this.belowCover.scrollIntoView({ behavior: 'smooth', block: 'start' })
     }, 100)
   }
 

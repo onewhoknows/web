@@ -59,6 +59,7 @@ export default new Hono().get('/', (c) => {
             <h1>One Who Knows</h1>
             <div class="rule" aria-hidden="true"><span class="mark"></span></div>
           </header>
+          <div id="below-cover" />
 
           {chapters.map((ch) => <>
             <section class="chapter" id={ch.slug} key={ch.slug}>
