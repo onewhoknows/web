@@ -206,7 +206,7 @@ const style = css`
       color: white;
       &[data-is-visible="true"] {
         opacity: 1;
-        width: 33rem;
+        width: 27rem;
         height: var(--btn-height);
         border-radius: calc(var(--radius) * 9);
         padding: 1.5rem 4.2rem 1.5rem 4.5rem;
@@ -264,7 +264,7 @@ const style = css`
         background: transparent;
         background-image: none;
         pointer-events: none;
-        transform: translateX(-28.8rem);
+        transform: translateX(-22.8rem);
         z-index: calc(var(--z-top-buttons) + 2);
       }
     }
