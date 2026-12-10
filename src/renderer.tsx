@@ -42,10 +42,12 @@ export const style = css`
     --easing: ease-in-out;
     --duration-fast: 120ms;
     --duration-normal: 300ms;
+    --duration-slow: 600ms;
     --fast-transition: all var(--duration-fast) var(--easing);
     --transition: all var(--duration-normal) var(--easing);
     --prop-transition: var(--duration-normal) var(--easing);
     --fast-prop-transition: var(--duration-fast) var(--easing);
+    --slow-prop-transition: var(--duration-slow) var(--easing);
 
     --max-width: 57rem;
     --speed: all 0.3s ease;

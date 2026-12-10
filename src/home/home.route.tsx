@@ -92,7 +92,7 @@ const style = css`
     position: relative;
     display: flex;
     height: 100dvh;
-    transition: all 600ms var(--easing);
+    transition: opacity var(--slow-prop-transition), transform var(--slow-prop-transition);
     overflow: hidden;
     /* data-is-visible */
     &[data-is-visible="true"] {
@@ -132,10 +132,12 @@ const style = css`
     }
     /* data-support-transition */
     &[data-support-transition="true"] {
-      #main,
-      #sidenav,
       #nav-toggle  {
-        transition: var(--transition);
+        transition: left var(--prop-transition);
+      }
+
+      #sidenav  {
+        transition: margin-left var(--prop-transition);
       }
     }
     &[data-support-transition="false"] {
@@ -187,9 +189,11 @@ const style = css`
       border: none;
       border-radius: 50%;
       cursor: pointer;
+    }
 
+    #nav-toggle {
       svg {
-        transition: var(--transition);
+        transition: transform var(--prop-transition);
       }
     }
 
@@ -297,7 +301,6 @@ const style = css`
     }
 
     #sidenav {
-      z-index: var(--z-sidnav);
       display: flex;
       flex-direction: column;
       flex: 0 0 auto;
@@ -511,6 +514,7 @@ const style = css`
     @media (max-width: 780px) {
       #sidenav {
         position: fixed;
+        z-index: var(--z-sidnav);
         top: 0;
         left: 0;
         height: 100dvh;
