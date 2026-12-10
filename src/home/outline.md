@@ -204,30 +204,27 @@
         - "That is not to be declared"
         - "To declare that the one who acts is the one who experiences the result is to fall into the eternalist view. To declare that one acts and another experiences the result is to fall into the annihilationist view. Teaching the essence, teaching the dharma, I avoid these two extremes. Keeping to the Middle Way, I teach the dharma, namely: When this is, that is; this arising, that arises."
 - Translation:
-    - To say "the same person who acts is the same person who experiences the result" requires that there be a stable, continuous entity that persists from the moment of action to the moment of consequence
-        - It requires that "the one who acts" and "the one who experiences" be identical (the same self, unchanged across time)
-        - This is precisely the eternalist view: the belief in a permanent, unchanging self (ātman) that remains the same through life, death, and rebirth
+    - Precisely, to say "the person who acts, is the person who experiences the result" requires a stable, continuous entity that persists, from the moment of action, to the moment of consequence
+        - This is the eternalist view: the belief in a permanent, unchanging self (ātman) that remains the same through life, death and rebirth
         - The Buddha rejects eternalism because nothing we have objectively experienced is permanent
-        - There is no stable entity that moves from action to result
-        - The body changes, the mind changes, the person who acted yesterday is not the same person experiencing today
-        - Conventionally yes, ultimately, no
-    - The opposite view says: 'The actor and the experiencer are completely different people. One person does the deed an someone else reaps the consequence'
-        - This is the annihilationist view (ucchedavāda): the belief that the self is destroyed at death, that there is no continuity and that the person who acted ceases and a wholly unrelated person arises to experience the result
+        - The body changes, the mind changes and the person who acted yesterday is not the exact same person experiencing today
+    - The opposite view says: 'The actor and the experiencer are completely different people. One person does the deed and someone else reaps the consequence'
+        - This is the annihilationist view: the belief that the self is destroyed at death, that there is no continuity and that the person who acted ceases, and a wholly unrelated person arises to experience the result
         - The Buddha rejects annihilationism too, because it destroys causal continuity
         - If the actor and the experiencer are entirely different, then moral responsibility is incoherent
         - Why should I care about the consequences of my actions if "I" will not experience them?
-        - Annihilationism leads to nihilism and moral irresponsibility
-    - Both eternalism and annihilationism assume that there is a self, either a permanent one or a destroyed one
-    - The Buddha's answer is dependent arising
-        - He does not say the actor and experiencer are the same
-        - He does not say the actor and experiencer are different
+        - Annihilationism leads to nihilism (values are meaningless) and moral irresponsibility
+    - Both eternalism and annihilationism assume that there is a self, either a permanent self or a destroyed self
+    - The Buddha's answer to the Student is dependent arising
+        - He does not say the actor and experiencer are the same (eternalism)
+        - He does not say the actor and experiencer are different (annihilationism)
         - He says: "When this is, that is; this arising, that arises."
             - The relationship between action and consequence is not one of identity (the same self)
             - The relationship between action and consequence is not one of difference (a different self)
             - The relationship between action and consequence is one of conditionality
             - A process arises conditioned by a previous process
-            - There is causal continuity, the stream flows, but there is no permanent entity that travels from action to result
-            - The Middle Way preserves moral responsibility without positing a permanent self
+            - There is causal continuity, the stream flows but there is no permanent entity that travels from action to result
+            - The Middle Way embraces moral responsibility, impermanence and process
 - Source: Saṁyuktāgama
 
 

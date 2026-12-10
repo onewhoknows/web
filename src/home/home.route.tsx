@@ -34,12 +34,12 @@ export default new Hono().get('/', (c) => {
 
         <aside id="sidenav" aria-label="Outline sections navigation">
           <header>
-            <a href="#cover">Outline</a>
+            <a data-sidenav-anchor href="#cover">Outline</a>
           </header>
           <ol class="no-scrollbar">
             {chapters.map((ch) => <>
               <li key={ch.slug}>
-                <a href={`#${ch.slug}`}>{ch.title}</a>
+                <a data-sidenav-anchor href={`#${ch.slug}`}>{ch.title}</a>
               </li>
             </>)}
           </ol>
