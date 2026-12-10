@@ -117,6 +117,13 @@ export const style = css`
     }
   }
 
+  mark {
+    background-color: #ffd700;
+    color: #1c2a26;
+    border-radius: 0.2rem;
+    padding: 0 .1rem
+  }
+
   @font-face {
     font-family: EB_Garamond;
     src: url("/eb_garamond_variable_font_weight.ttf") format("truetype");

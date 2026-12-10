@@ -2,15 +2,15 @@
 
 import { Hono } from 'hono'
 import { css, Style } from 'hono/css'
+import chapters from '@src/home/outline.json'
 import svgWheel from '@src/svg/wheel.html?raw'
+import svgClose from '@src/svg/close.html?raw'
 import svgSearch from '@src/svg/search.html?raw'
-import mdOutline from '@src/home/outline.md?raw'
 import { OutlineList } from '@src/home/OutlineList'
-import { parseOutline } from '@src/home/parseOutline'
 import { bindHome } from '@onewhoknows/directives/compiled'
 
+
 export default new Hono().get('/', (c) => {
-  const chapters = parseOutline(mdOutline)
   const description = 'An outline about The Buddha\'s teachings'
 
   return c.render(
@@ -22,23 +22,19 @@ export default new Hono().get('/', (c) => {
       <meta property="og:description" content={description} />
       <meta name="description" content={description} />
 
-      <div data-directive={bindHome()} data-support-transition={false} data-is-sidenav-visible={false} data-is-visible={false} id="home">
-        <button
-          id="nav-toggle"
-          type="button"
-          aria-expanded="false"
-          aria-controls="sidenav"
-          aria-label="Toggle contents"
-        >
+      <div data-directive={bindHome(chapters)} data-support-transition={false} data-is-sidenav-visible={false} data-is-visible={false} id="home">
+        <button id="nav-toggle" type="button" aria-expanded="false" aria-controls="sidenav" aria-label="Toggle contents" >
           <span dangerouslySetInnerHTML={{ __html: svgWheel }} aria-hidden="true" />
         </button>
 
-        <button
-          id="search-toggle"
-          type="button"
-          aria-label="Search outline"
-        >
+        <button id="search-toggle" type="button" aria-label="Search outline" data-is-input-visible={false} >
           <span dangerouslySetInnerHTML={{ __html: svgSearch }} aria-hidden="true" />
+        </button>
+
+        <input data-is-visible={false} id="search-input" />
+
+        <button data-is-input-visible={false} id="search-input-hide" type="button" aria-label="Hide search input">
+          <span dangerouslySetInnerHTML={{ __html: svgClose }} aria-hidden="true" />
         </button>
 
         <header id="cover-mini" aria-hidden="true">
@@ -71,7 +67,7 @@ export default new Hono().get('/', (c) => {
                 <div class="rule" aria-hidden="true"><span class="mark"></span></div>
               </header>
 
-              <OutlineList items={ch.items} />
+              <OutlineList items={ch.listItems} />
             </section>
           </>)}
 
@@ -88,16 +84,18 @@ export default new Hono().get('/', (c) => {
 
 const style = css`
   #home {
+   --btn-height: 3.9rem;
+   --btn-margin: 1.8rem;
+   --btn-icon-height: 2.1rem;
+
     position: relative;
     display: flex;
-    height: 100vh;
     height: 100dvh;
-    overflow: hidden;
     transition: all 600ms var(--easing);
+    overflow: hidden;
     /* data-is-visible */
     &[data-is-visible="true"] {
       opacity: 1;
-      transform: translateY(0);
     }
     &[data-is-visible="false"] {
       opacity: 0;
@@ -154,45 +152,121 @@ const style = css`
     }
 
     #nav-toggle,
-    #search-toggle {
-      position: absolute;
-      z-index: var(--z-top-buttons);
-      top: 1.8rem;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      width: 3.6rem;
-      height: 3.6rem;
-      padding: 0;
-      background-color: var(--green-bg-color);
-      background-image: var(--green-bg-image);
+    #search-toggle,
+    #search-input,
+    #search-input-hide,
+    #cover-mini {
+      position: fixed;
+    }
+
+    #nav-toggle,
+    #search-toggle,
+    #search-input-hide  {
       color: #ffd700;
-      border: none;
-      border-radius: 50%;
-      cursor: pointer;
-      &:hover {
-        box-shadow: 0px 10px 9px 1px rgba(0 ,0, 0, 0.33);
-        transform: translateY(-0.2rem);
-      }
-      &:active {
-        transform: translateY(0) scale(0.98);
-        box-shadow: 0px 9px 3px 0 rgba(0 ,0, 0, 0.33);
-      }
+      z-index: var(--z-top-buttons);
+      top: var(--btn-margin);
 
       svg,
       span {
-        width: 2.1rem;
-        height: 2.1rem;
+        width: var(--btn-icon-height);
+        height: var(--btn-icon-height);
       }
+    }
+
+    #nav-toggle,
+    #search-toggle {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: var(--btn-height);
+      height: var(--btn-height);
+      padding: 0;
+      background-color: var(--green-bg-color);
+      background-image: var(--green-bg-image);
+      border: none;
+      border-radius: 50%;
+      cursor: pointer;
 
       svg {
         transition: var(--transition);
       }
     }
 
+    #search-input {
+      position: absolute;
+      z-index: calc(var(--z-top-buttons) - 1);
+      top: var(--btn-margin);
+      right: var(--btn-margin);
+      transition: var(--transition);
+      outline: none;
+      border: none;
+      background-color: var(--green-bg-color);
+      background-image: var(--green-bg-image);
+      font-size: 111%;
+      color: white;
+      &[data-is-visible="true"] {
+        opacity: 1;
+        width: 33rem;
+        height: var(--btn-height);
+        border-radius: calc(var(--radius) * 9);
+        padding: 1.5rem 4.2rem 1.5rem 4.5rem;
+        pointer-events: auto;
+      }
+      &[data-is-visible="false"] {
+        width: 0.01rem;
+        height: 0.01rem;
+        opacity: 0;
+        pointer-events: none;
+      }
+      &:focus {
+        box-shadow: 0 0 0 0.3rem rgb(255 215 0 / 43%);
+      }
+    }
+
+    #search-input-hide {
+      position: absolute;
+      z-index: calc(var(--z-top-buttons) + 1);
+      top: var(--btn-margin);
+      right: var(--btn-margin);
+      background: none;
+      border: none;
+      cursor: pointer;
+      transition: var(--transition);
+      overflow: hidden;
+      padding: 0;
+      &[data-is-input-visible="true"] {
+        opacity: 1;
+        width: var(--btn-height);
+        height: var(--btn-height);
+
+        svg {
+          width: 2.1rem;
+          height: 2.1rem;
+        }
+      }
+      &[data-is-input-visible="false"] {
+        width: 0.01rem;
+        height: 0.01rem;
+        opacity: 0;
+        pointer-events: none;
+
+        svg {
+          width: 0.01rem;
+          height: 0.01rem;
+        }
+      }
+    }
+
     #search-toggle {
       right: 0.93rem;
       transition: var(--transition);
+      &[data-is-input-visible="true"] {
+        background: transparent;
+        background-image: none;
+        pointer-events: none;
+        transform: translateX(-28.8rem);
+        z-index: calc(var(--z-top-buttons) + 2);
+      }
     }
 
     #cover-mini {
@@ -222,13 +296,11 @@ const style = css`
     }
 
     #sidenav {
-      position: relative;
       z-index: var(--z-sidnav);
       display: flex;
       flex-direction: column;
       flex: 0 0 auto;
       width: 30rem;
-      height: 100%;
       min-height: 0;
       overflow: hidden; /* clip the <ol> scroll region */
       background-color: #f2ebda;
@@ -301,7 +373,6 @@ const style = css`
     #main {
       flex: 1 1 auto;
       min-width: 0;
-      height: 100%;
       overflow-y: auto;
       overscroll-behavior: contain;
       scroll-behavior: smooth;
@@ -438,10 +509,10 @@ const style = css`
 
     @media (max-width: 780px) {
       #sidenav {
-        position: absolute;
+        position: fixed;
         top: 0;
         left: 0;
-        height: 100%;
+        height: 100dvh;
         box-shadow: 0 0 4rem rgba(0, 0, 0, 0.2);
       }
     }

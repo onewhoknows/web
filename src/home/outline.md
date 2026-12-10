@@ -408,7 +408,7 @@
         - Curious
         - “This thought leads to harm”
         - “This thought leads to wellbeing”
-- Root
+- Source
     - Judgement
         - Self Aversion
     - Discernment
@@ -431,7 +431,7 @@
 - Buddha-nature
 - When our heart-mind is quiet and defilements are suspended, what remains?
     - A luminous, aware quality
-    - A heart-mind that is clear, bright, knowing
+    - A heart-mind that is clear, bright and knowing
 - Invitation to verify this first-person
     - By mindfully observing the impermanent, dependently arisen nature of all mental and physical phenomena, the obscurations that hide the Buddha-nature are gradually removed
     - Mindfulness is the practice that reveals this innate potential
@@ -447,17 +447,6 @@
         - Extend the awareness to all of the body’s constituent parts
     - Heart-Mind
         - Observe thoughts and feelings without judgement and with discernment
-
-
-# The Buddha on Gratification
-- Quote: "When one dwells contemplating gratification in things that can be clung to, craving increases. With craving as condition, clinging comes to be.”
-- Translation:
-    - Gratifying focus conditions craving
-    - Craving conditions clinging
-- Thoughts:
-    - "Stop all pleasant thoughts” is not the practice
-    - "Observe when pleasant thoughts lead to suffering” is the practice
-- Source: Pali Canon
 
 
 # Intuition
@@ -496,15 +485,6 @@
     - Cultivation is the sustained orientation of the heart-mind toward awakening
 
 
-# Awakening, Nirvana, Liberation and Wisdom
-- The realization of Emptiness
-- Mindfulness conditions Awakening, Nirvana, Liberation and Wisdom
-- Mindfulness helps us notice the arising and passing of phenomena
-- Mindfulness helps us notice impermanence 
-- Meditation conditions Awakening, Nirvana, Liberation and Wisdom because it’s easier for us to see emptiness consistently, when our heart-mind is steady
-- Awakening, Nirvana, Liberation and Wisdom is the Emptiness Perspective
-
-
 # The Buddha on Prayer
 - Quote: “Just as the dawn is the forerunner and harbinger of the sunrise, so too, right view, is the forerunner and harbinger of skillful qualities.”
 - Translation:
@@ -519,14 +499,61 @@
 - Source: Pubbaṅgamasutta
 
 
+# The Buddha on Visualization
+- Quote: "Furthermore, a noble disciple recollects the deities thus: 'There are devas who are endowed with faith, virtue, learning, generosity, and wisdom. Just as those devas are endowed with faith, virtue, learning, generosity, and wisdom, so too am I endowed with faith, virtue, learning, generosity, and wisdom.' When a noble disciple recollects the deities thus, their mind is not obsessed by lust, hatred, or delusion; their mind is upright and serene."
+- Translation:
+    - Bring to mind beings who embody faith, virtue, learning, generosity, and wisdom
+    - Imagine them as examples
+    - Know that 'These qualities are in me too'
+- Thoughts:
+    - This visualization practice uses imagination as a mirror
+    - We look at the deities and see what is possible, and then we look at ourselves, and see the same potential here
+    - "These qualities are present in me, in whatever measure, I recognize them"
+    - Visualization transforms the one who visualizes
+    - Remember the devas as examples of what cultivation produces
+    - Not a petition
+    - Aspiration and cultivation
+    - Even this practice can become clinging, if we grasp at the serenity it produces, or if we grasp at the identity of being a "good practitioner"
+    - Even this practice can become clinging ,if we do not see the loveliness and the impermanence together (emptiness perspective)
+- Source: Mahānāma Sutta
+
+
+# The Buddha on Gratification
+- Quote: "When one dwells contemplating gratification in things that can be clung to, craving increases. With craving as condition, clinging comes to be.”
+- Translation:
+    - Gratifying focus conditions craving
+    - Craving conditions clinging
+- Thoughts:
+    - Gratifying thoughts can become clinging, if we do not see the loveliness and the impermanence together (emptiness perspective)
+- Source: Pali Canon
+
+
+# Awakening, Nirvana, Liberation and Wisdom
+- Awakening, Nirvana, Liberation and Wisdom is the realization of the Emptiness Perspective
+    - The Middle Way between the Conventional Truth and the Ultimate Truth
+    - All is real AND All is impermanent
+- Mindfulness helps us notice the arising and passing of phenomena
+- Mindfulness helps us notice impermanence 
+- Mindfulness conditions the Emptiness Perspective
+- Mindfulness conditions Awakening, Nirvana, Liberation and Wisdom
+- Meditation conditions Awakening, Nirvana, Liberation and Wisdom, because a steady heart-mind, can see Emptiness consistently
+
+
 # Prayer Practice
 - The most basic Buddhist prayer is the aspiration for the welfare of all beings:
     - "May all beings find peace"
 - The Buddha's prayer made beneath the Bodhi tree:
     - "I shall not rise from this seat until I attain awakening"
 - Recommended cultivation prayer:
-    - Inhale: I am awakened
-    - Exhale: All is impermanent
+    - "I am awakened"
+        - Think this on inhale
+        - This is a recognition of our innate potential (Tathāgatagarbha)
+        - In the rock, there is gold
+        - Optional Visualization: From the heart, imagine a Sun surrounding the body that is growing in size, brightness and intensity, as the inhale continues
+    - "All is impermanent"
+        - Think this on exhale
+        - Optional Visualization: From the heart, the Sun explodes, all fades, silence remains
+    - Whenever the mind would love a break from thoughts, sprinkle in mindfulness, be aware now
 
 
 # Budh

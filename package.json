@@ -5,7 +5,8 @@
     "dev": "cf dev",
     "build": "cf build",
     "deploy": "cf deploy",
-    "typecheck": "cf workers types && tsc"
+    "typecheck": "cf workers types && tsc",
+    "build:outline": "vite-node src/home/buildOutline.ts"
   },
   "dependencies": {
     "@onewhoknows/directives": "github:onewhoknows/directives#5f21dcdc00e23a33c63db7ef0903e623ce428d2c",
@@ -18,6 +19,7 @@
     "@hono/cli": "^1.0.0",
     "cf": "^1.0.0-rc.9",
     "typescript": "^7.0.2",
-    "vite": "^8.3.0"
+    "vite": "^8.3.0",
+    "vite-node": "^6.0.0"
   }
 }
