@@ -53,6 +53,11 @@ export const style = css`
     --font-family-cormorant: "Cormorant_Garamond", serif;
     --green-bg-color: #1c2a26;
     --green-bg-image: radial-gradient(120% 95% at 50% 0%, #2f443e 0%, #16211e 72%);
+
+    --z-top-buttons: 4;
+    --z-sidnav: 3;
+    --z-top-nav: 2;
+    --z-content: 1;
   }
 
   html {

@@ -3,6 +3,7 @@
 import { Hono } from 'hono'
 import { css, Style } from 'hono/css'
 import svgWheel from '@src/svg/wheel.html?raw'
+import svgSearch from '@src/svg/search.html?raw'
 import mdOutline from '@src/home/outline.md?raw'
 import { OutlineList } from '@src/home/OutlineList'
 import { parseOutline } from '@src/home/parseOutline'
@@ -32,6 +33,18 @@ export default new Hono().get('/', (c) => {
           <span dangerouslySetInnerHTML={{ __html: svgWheel }} aria-hidden="true" />
         </button>
 
+        <button
+          id="search-toggle"
+          type="button"
+          aria-label="Search outline"
+        >
+          <span dangerouslySetInnerHTML={{ __html: svgSearch }} aria-hidden="true" />
+        </button>
+
+        <header id="cover-mini" aria-hidden="true">
+          <a href="#cover">One Who Knows</a>
+        </header>
+
         <aside id="sidenav" aria-label="Outline sections navigation">
           <header>
             <a data-sidenav-anchor href="#cover">Outline</a>
@@ -45,7 +58,7 @@ export default new Hono().get('/', (c) => {
           </ol>
         </aside>
 
-        <div id="main">
+        <div id="main" class="no-scrollbar">
           <header id="cover">
             <h1>One Who Knows</h1>
             <div class="rule" aria-hidden="true"><span class="mark"></span></div>
@@ -93,7 +106,17 @@ const style = css`
     /* data-is-sidenav-visible */
     &[data-is-sidenav-visible="true"] {
       #nav-toggle {
-        left: 2.31rem;
+        left: 1.8rem;
+      }
+
+      #search-toggle {
+        right: 1.8rem;
+      }
+
+      @media (min-width: 781px) {
+        #cover-mini {
+          left: calc(30rem + 1px);
+        }
       }
     }
     &[data-is-sidenav-visible="false"] {
@@ -122,11 +145,19 @@ const style = css`
         transition: none;
       }
     }
+    /* scrolled below cover */
+    &[data-is-cover-past="true"] {
+      #cover-mini {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
 
-    #nav-toggle {
+    #nav-toggle,
+    #search-toggle {
       position: absolute;
+      z-index: var(--z-top-buttons);
       top: 1.8rem;
-      z-index: 30;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -135,7 +166,7 @@ const style = css`
       padding: 0;
       background-color: var(--green-bg-color);
       background-image: var(--green-bg-image);
-      color: #e8dfc8;
+      color: #ffd700;
       border: none;
       border-radius: 50%;
       cursor: pointer;
@@ -159,9 +190,40 @@ const style = css`
       }
     }
 
+    #search-toggle {
+      right: 0.93rem;
+      transition: var(--transition);
+    }
+
+    #cover-mini {
+      position: absolute;
+      z-index: var(--z-top-nav);
+      top: 0;
+      left: 0;
+      right: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-sizing: border-box;
+      height: 7.2rem;
+      background-color: var(--green-bg-color);
+      background-image: var(--green-bg-image);
+      font-family: var(--font-family-cormorant);
+      font-size: 2.4rem;
+      font-weight: 500;
+      opacity: 0;
+      transform: translateY(-100%);
+      transition: var(--transition);
+
+      a {
+        color: #efe6d2;
+        text-decoration: none;
+      }
+    }
+
     #sidenav {
       position: relative;
-      z-index: 20;
+      z-index: var(--z-sidnav);
       display: flex;
       flex-direction: column;
       flex: 0 0 auto;
@@ -175,9 +237,9 @@ const style = css`
 
       header {
         flex: 0 0 auto;
-        font-size: 81%;
+        font-size: 120%;
         letter-spacing: 0.3rem;
-        padding: 2.22rem 0 0 7.2rem;
+        padding: 1.59rem 0 0 6.9rem;
         font-weight: 500;
         margin-bottom: var(--space-lite);
 
@@ -210,7 +272,7 @@ const style = css`
           a {
             display: flex;
             gap: 1rem;
-            padding: 0.9rem 0.9rem 0.9rem 3.9rem;
+            padding: 0.9rem 0.9rem 0.9rem 3.3rem;
             font-size: 90%;
             line-height: 1.35;
             color: var(--text-color);
@@ -318,10 +380,12 @@ const style = css`
           /* shared base for every depth */
           li {
             position: relative;
+            z-index: var(--z-content);
             color: var(--text-color);
             &::before {
               content: "";
               position: absolute;
+              z-index: var(--z-content);
               left: 0;
             }
           }
@@ -378,7 +442,6 @@ const style = css`
         top: 0;
         left: 0;
         height: 100%;
-        z-index: 25;
         box-shadow: 0 0 4rem rgba(0, 0, 0, 0.2);
       }
     }
