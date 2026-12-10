@@ -5,6 +5,7 @@ import type { Chapter, ChapterSearchIndex } from '@src/home/home.types'
 
 
 export class HomeSearch {
+  cover: HTMLElement
   main: HTMLDivElement
   home: HTMLDivElement
   navList: HTMLOListElement
@@ -19,9 +20,11 @@ export class HomeSearch {
     searchInput: HTMLInputElement,
     main: HTMLDivElement,
     navList: HTMLOListElement,
+    cover: HTMLElement
   ) {
     this.main = main
     this.home = home
+    this.cover = cover
     this.navList = navList
     this.searchInput = searchInput
     this.belowCover = query<HTMLDivElement>('#below-cover').root(this.main).one()
@@ -70,8 +73,7 @@ export class HomeSearch {
     this.searchTimer = window.setTimeout(() => {
       this.searchTimer = null
       this.applySearch(this.searchInput.value)
-      this.belowCover.scrollIntoView({ behavior: 'smooth', block: 'start' })
-    }, 100)
+    }, 100);
   }
 
   #onSearchKeydown = (e: KeyboardEvent) => {
@@ -109,6 +111,8 @@ export class HomeSearch {
         }
       }
     }
+
+    (this.searchInput.value ? this.belowCover : this.cover).scrollIntoView({ behavior: 'instant', block: 'start' })
   }
 
   #unhighlightAll() {

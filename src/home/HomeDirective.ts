@@ -38,7 +38,7 @@ export class HomeDirective {
     this.#bindIntersectionObserver()
 
     new HomScrollPersistance(this.main, this.navList)
-    this.search = new HomeSearch(chapters, this.home, this.searchInput, this.main, this.navList)
+    this.search = new HomeSearch(chapters, this.home, this.searchInput, this.main, this.navList, this.cover)
   }
 
   #initSidenavVisibilityOnMobile() {
