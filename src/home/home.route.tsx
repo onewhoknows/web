@@ -207,7 +207,7 @@ const style = css`
       border: none;
       background-color: var(--green-bg-color);
       background-image: var(--green-bg-image);
-      font-size: 111%;
+      font-size: 96%;
       color: white;
       &[data-is-visible="true"] {
         opacity: 1;
@@ -313,7 +313,7 @@ const style = css`
 
       header {
         flex: 0 0 auto;
-        font-size: 96%;
+        font-size: 120%;
         letter-spacing: 0.3rem;
         padding: 1.59rem 0 0 6.9rem;
         font-weight: 500;
