@@ -1,13 +1,19 @@
 {
   "name": "@onewhoknows/web",
   "type": "module",
+  "engines": {
+    "node": "24.22.1",
+    "npm": "10.9.2"
+  },
   "scripts": {
     "deploy": "scripts cf:deploy",
     "typecheck": "scripts cf:typecheck",
     "build:outline": "node src/home/buildOutline.ts",
     "commit": "scripts commit --steps build,typecheck",
+    "cf:align": "volta install node@24.22.1 npm@10.9.2",
     "dev": "npm run build:outline && directives && cf dev",
-    "build": "npm run build:outline && directives && npm run typecheck && cf build"
+    "build": "npm run build:outline && directives && npm run typecheck && cf build",
+    "reinstall": "npm run cf:align && rm -rf node_modules package-lock.json && npm cache clean --force && npm install"
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "^2.0.0-rc.10",
