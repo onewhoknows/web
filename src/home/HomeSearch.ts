@@ -11,8 +11,15 @@ export class HomeSearch {
   navList: HTMLOListElement
   belowCover: HTMLDivElement
   searchInput: HTMLInputElement
+  noSearchResults: HTMLDivElement
   index: ChapterSearchIndex[] = []
   searchTimer: number | null = null
+  /** Normalized form of the last applied query — lets us skip no-op passes. */
+  #lastWordsKey: string | null = null
+  /** Marks created by the current search, so we can undo exactly those. */
+  #highlightedMarks: HTMLElement[] = []
+  /** Where the viewport was last pinned by applySearch (drives scroll-on-flip). */
+  #lastScrollTarget: ScrollTarget = 'cover'
 
   constructor(
     chapters: Chapter[],
@@ -28,6 +35,8 @@ export class HomeSearch {
     this.navList = navList
     this.searchInput = searchInput
     this.belowCover = query<HTMLDivElement>('#below-cover').root(this.main).one()
+    this.noSearchResults = query<HTMLDivElement>('#no-search-results').root(this.main).one()
+    this.noSearchResults.classList.add('hidden')
     this.#initSearch(chapters)
   }
 
@@ -92,18 +101,28 @@ export class HomeSearch {
 
   applySearch(rawQuery: string) {
     const words = rawQuery.toLowerCase().split(/\s+/).filter(Boolean)
-    this.#unhighlightAll()
+    const wordsKey = words.join(' ')
+
+    // If the normalized query is unchanged there is literally nothing to do:
+    // no display flips, no highlight changes, no scroll.
+    if (wordsKey === this.#lastWordsKey) return
+    this.#lastWordsKey = wordsKey
 
     const isFiltering = words.length > 0
+
+    this.#unhighlightAll()
+
+    let anyMatch = false
 
     for (let i = 0; i < this.index.length; i++) {
       const ci = this.index[i]
       const matches = !isFiltering || words.every((w) => ci.haystack.includes(w))
+      if (matches) anyMatch = true
+
+      // Only touch the DOM when the value actually changes.
       const display = matches ? '' : 'none'
-
-      ci.section.style.display = display
-
-      if (ci.sidenavLi) ci.sidenavLi.style.display = display
+      if (ci.section.style.display !== display) ci.section.style.display = display
+      if (ci.sidenavLi && ci.sidenavLi.style.display !== display) ci.sidenavLi.style.display = display
 
       if (isFiltering && matches) {
         for (let j = 0; j < ci.textEls.length; j++) {
@@ -112,12 +131,27 @@ export class HomeSearch {
       }
     }
 
-    (this.searchInput.value ? this.belowCover : this.cover).scrollIntoView({ behavior: 'instant', block: 'start' })
+    // Show the "no results" panel only when filtering produced zero matches.
+    this.noSearchResults.classList.toggle('hidden', !(isFiltering && !anyMatch))
+
+    // Scroll target:
+    //   - not filtering            -> cover (top of page)
+    //   - filtering, no results    -> cover (top of page)
+    //   - filtering, has results   -> below-cover (where the results live)
+    // Only scroll when the target actually flips, so mid-search typing and
+    // manual scrolling aren't disturbed.
+    const scrollTarget: ScrollTarget = isFiltering && anyMatch ? 'below-cover' : 'cover'
+
+    if (scrollTarget !== this.#lastScrollTarget) {
+      this.#lastScrollTarget = scrollTarget;
+      (scrollTarget === 'below-cover' ? this.belowCover : this.cover).scrollIntoView({ behavior: 'instant', block: 'start' })
+    }
   }
 
   #unhighlightAll() {
-    const marks = this.home.querySelectorAll<HTMLElement>('mark[data-search]')
+    const marks = this.#highlightedMarks
     if (marks.length === 0) return
+    this.#highlightedMarks = []
 
     const parents = new Set<Node>()
 
@@ -134,14 +168,11 @@ export class HomeSearch {
   }
 
   #highlightEl(el: Element, words: string[]) {
-    const textNodes: Text[] = []
-
+    // Snapshot first: replaceChild mutates the live childNodes list.
     for (const node of Array.from(el.childNodes)) {
-      if (node.nodeType === Node.TEXT_NODE) textNodes.push(node as Text)
-    }
-
-    for (let i = 0; i < textNodes.length; i++) {
-      this.#highlightTextNode(textNodes[i], words)
+      if (node.nodeType === Node.TEXT_NODE) {
+        this.#highlightTextNode(node as Text, words)
+      }
     }
   }
 
@@ -190,6 +221,8 @@ export class HomeSearch {
       mark.dataset.search = ''
       mark.textContent = text.slice(start, end)
       frag.appendChild(mark)
+      this.#highlightedMarks.push(mark)
+
       pos = end
       i++
     }
@@ -201,3 +234,6 @@ export class HomeSearch {
     node.parentNode!.replaceChild(frag, node)
   }
 }
+
+
+type ScrollTarget = 'cover' | 'below-cover'

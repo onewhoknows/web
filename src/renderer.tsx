@@ -126,6 +126,70 @@ export const style = css`
     padding: 0 .1rem
   }
 
+  .note {
+    /* Neutral default */
+    --note-ink: #4d5665;
+    --note-bg: #f4f6fa;
+    --note-line: #dde2ea;
+    --note-accent: #8a93a3;
+    --note-icon-bg: #8a93a3;
+    --note-icon-ink: #ffffff;
+
+    display: flex;
+    align-items: flex-start;
+    gap: 0.9rem;
+    margin: var(--space-lite) 0;
+    padding: 1.1rem 1.3rem;
+    font-size: 93%;
+    color: var(--note-ink);
+    background: var(--note-bg);
+    border: 0.1rem solid var(--note-line);
+    border-left-width: 0.4rem;
+    border-left-color: var(--note-accent);
+    border-radius: 0.8rem;
+    &.yellow {
+      --note-ink: #7a4a06;
+      --note-bg: #fff7ea;
+      --note-line: #f0d9a8;
+      --note-accent: #b45309;
+      --note-icon-bg: #b45309;
+    }
+    &.red {
+      --note-ink: #7a1a14;
+      --note-bg: #fdf2f1;
+      --note-line: #f0c9c6;
+      --note-accent: #b3261e;
+      --note-icon-bg: #b3261e;
+    }
+    &.blue {
+      --note-ink: #123a63;
+      --note-bg: #eef5fd;
+      --note-line: #c3daf2;
+      --note-accent: #1d6fb8;
+      --note-icon-bg: #1d6fb8;
+    }
+
+    & > .ic {
+      display: flex;
+      flex: 0 0 auto;
+      align-items: center;
+      justify-content: center;
+      width: 1.8rem;
+      height: 1.8rem;
+      margin-top: 0.45rem;
+      border-radius: 50%;
+      background: var(--note-icon-bg);
+      color: var(--note-icon-ink);
+      font-size: 1.1rem;
+      font-weight: 700;
+      line-height: 1;
+    }
+  }
+
+  .hidden {
+    display: none;
+  }
+
   @font-face {
     font-family: EB_Garamond;
     src: url("/eb_garamond_variable_font_weight.ttf") format("truetype");

@@ -61,6 +61,13 @@ export default new Hono().get('/', (c) => {
           </header>
           <div id="below-cover" />
 
+          <div id="no-search-results" class="hidden">
+            <div class="note yellow">
+              <span class="ic" aria-hidden="true">i</span>
+              <span>No search results found</span>
+            </div>
+          </div>
+
           {chapters.map((ch) => <>
             <section class="chapter" id={ch.slug} key={ch.slug}>
               <header>
@@ -486,6 +493,14 @@ const style = css`
 
           /* spacing between nested lists at any depth */
           > li ul { padding: 0 0 0 0.51rem; }
+        }
+      }
+
+      #no-search-results {
+        min-height: calc(100vh - 48rem);
+
+        .note {
+          margin: var(--space-lite);
         }
       }
 

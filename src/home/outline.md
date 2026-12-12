@@ -432,15 +432,17 @@
 
 
 # Mindfulness Practice
-- The Buddha suggests contemplating the following not as permanent things but as impermanent processes:
+- The Buddha suggests contemplating the following, not as permanent things, but as impermanent processes, and not with judgement, but with discernment (clear comprehension):
     - Body
-        - Breathe naturally
-        - Know that we are breathing in
-        - Know that we are breathing out
+        - Notice breathing in
+        - Notice breathing out
+        - Notice sounds
+        - Notice body sensations
         - Extend this awareness to all postures (sitting, standing, walking)
-        - Extend the awareness to all of the body’s constituent parts
     - Heart-Mind
-        - Observe thoughts and feelings without judgement and with discernment
+        - Notice thoughts
+        - Notice intentions
+        - Notice feelings
 
 
 # Intuition
@@ -509,17 +511,17 @@
     - Aspiration and cultivation
     - Even this practice can become clinging, if we grasp at the serenity it produces
     - Even this practice can become clinging, if we grasp at the identity of being a "good practitioner"
-    - Even this practice can become clinging, if we do not see the loveliness (cultivation process) AND the impermanence together (emptiness perspective)
+    - Even this practice can become clinging, if we do not see the loveliness (cultivation process) AND the impermanence (everything changes), together (emptiness perspective)
 - Source: Mahānāma Sutta
 
 
 # The Buddha on Gratification
-- Quote: "When one dwells contemplating gratification in things that can be clung to, craving increases. With craving as condition, clinging comes to be.”
+- Quote: "When one dwells, contemplating gratification in things that can be clung to, craving increases. With craving as condition, clinging comes to be.”
 - Translation:
     - Gratifying focus conditions craving
     - Craving conditions clinging
 - Thoughts:
-    - Gratifying thoughts can become clinging, if we do not see the loveliness (gratifying thoughts) and the impermanence together (emptiness perspective)
+    - Gratifying thoughts can become clinging, if we do not see the loveliness (gratifying thoughts) and the impermanence (everything changes), together (emptiness perspective)
 - Source: Pali Canon
 
 
@@ -539,16 +541,22 @@
     - "May all beings find peace"
 - The Buddha's prayer made beneath the Bodhi tree:
     - "I shall not rise from this seat until I attain awakening"
-- Recommended cultivation prayer:
+- Recommended Prayer:
     - "I am awakened"
         - Think this on inhale
-        - This is a recognition of our innate potential (Tathāgatagarbha)
-        - In the rock, there is gold
-        - Optional Visualization: From the heart, imagine a Sun surrounding the body that is growing in size, brightness and intensity, as the inhale continues
+        - This is a recognition of our innate potential
+            - Tathāgatagarbha
+            - In the rock, there is gold
+        - From the heart, imagine a Sun surrounding the body that is growing in size, brightness and intensity, as the inhale continues
     - "All is impermanent"
         - Think this on exhale
-        - Optional Visualization: From the heart, the Sun explodes, all fades, silence remains
-    - Whenever the mind would love a break from thoughts, sprinkle in mindfulness, be aware now
+        - This is a big realization, the inhale can feel empowering, the exhale can feel scary, to help with this, try this four step progression
+            - My Discordant Thoughts: All of these are impermanent, imagine them fading away as we exhale through them
+            - My Clinging: All of these are impermanent, imagine them fading away as we exhale through them
+            - Computer Restart: We know that restarting a computer is helpful, and even if everything fadded away, who's to know that all + you wouldn't come back rejuvinated
+            - Computer Shutdown: Once the idea of a Restart (full off + full on) is not painful, begin to open up to the idea that maybe even my conventional "I" may not come back in the next reboot
+        - With any given exhale, please feel free to savor any of the above four  
+    - Whenever the heart-mind would love a break from thoughts, sprinkle in mindfulness, be aware now
 
 
 # Budh
