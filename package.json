@@ -11,8 +11,8 @@
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "^2.0.0-rc.10",
-    "@onewhoknows/directives": "github:onewhoknows/directives#616ef16e733bb43e1376629c02320bcf93929943",
-    "@onewhoknows/dom": "github:onewhoknows/dom#6359273a55ee6c937de35b116d1a722278743aab",
+    "@onewhoknows/directives": "github:onewhoknows/directives#26fb3dbaccc04a82230aa54246fa07ac86450d5c",
+    "@onewhoknows/dom": "github:onewhoknows/dom#830bb26dda8d5103a1b449ace54a20158fea60d9",
     "@onewhoknows/scripts": "github:onewhoknows/scripts#3e8f58ab533b797d2bf0d5f595c5be2b83adce22",
     "@hono/cli": "^1.0.0",
     "cf": "^1.1.0",

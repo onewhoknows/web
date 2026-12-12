@@ -391,7 +391,6 @@ const style = css`
         color: #efe6d2;
         background-color: var(--green-bg-color);
         background-image: var(--green-bg-image);
-        border-bottom: 2px solid #a8842c;
 
         h1 {
           font-family: var(--font-family-cormorant);
