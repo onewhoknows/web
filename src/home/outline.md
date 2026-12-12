@@ -507,8 +507,9 @@
     - Remember the devas as examples of what cultivation produces
     - Not a petition
     - Aspiration and cultivation
-    - Even this practice can become clinging, if we grasp at the serenity it produces, or if we grasp at the identity of being a "good practitioner"
-    - Even this practice can become clinging ,if we do not see the loveliness and the impermanence together (emptiness perspective)
+    - Even this practice can become clinging, if we grasp at the serenity it produces
+    - Even this practice can become clinging, if we grasp at the identity of being a "good practitioner"
+    - Even this practice can become clinging, if we do not see the loveliness (cultivation process) AND the impermanence together (emptiness perspective)
 - Source: Mahānāma Sutta
 
 
@@ -518,7 +519,7 @@
     - Gratifying focus conditions craving
     - Craving conditions clinging
 - Thoughts:
-    - Gratifying thoughts can become clinging, if we do not see the loveliness and the impermanence together (emptiness perspective)
+    - Gratifying thoughts can become clinging, if we do not see the loveliness (gratifying thoughts) and the impermanence together (emptiness perspective)
 - Source: Pali Canon
 
 
