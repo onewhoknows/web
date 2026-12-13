@@ -581,29 +581,34 @@
     - Analysis:
         - "I Am Awakened" is the recognition of our innate potential (Tathāgatagarbha) (In the rock, there is gold)
             - Optional Visualization: From the heart, imagine a Sun surrounding the body that is growing in size, brightness and intensity, as the inhale continues
-        - "All is Impermanent" is a big realization. The inhale feels empowering, the exhale can feel scary but to help, please feel free to flow through this three step progression:
+        - "All is Impermanent" is a big realization. The inhale feels empowering, the exhale can feel scary, but to help, please feel free to flow through this three step progression, to build comfort towards "All is Impermanent":
             - My discordant thoughts are impermanent...
                 - Everything changes
-                - None of these thoughts lasts forever
-                - As I exhale, my discordant thoughts fade away
-            - My clinging is impermanent...
-                - Everything changes, including my clinging and my clinging fades away as I exhale
+                - None of these thoughts last forever
+                - On exhale think, "All my discordant thoughts, are fading away"
             - Must "I" cling to eternal life?
                 - No
                 - All is impermanent
-                - As I exhale, I release my clinging, to eternal life
-        - Prayer is lovely, it's mentally stimulating and can also feel mentally taxing (e.g., thoughts on every inhale and exhale). Whenever the heart-mind would love a break from thoughts, sprinkle in mindfulness, be aware now
+                - On exhale think, "My eternal life clinging, is fading away"
+            - All my clinging is impermanent...
+                - Everything changes
+                - Including my clinging
+                - On exhale think, "All my clinging, is fading away"
+        - Prayer is lovely, prayer is the compass but it can also feel mentally taxing (e.g., thoughts on every inhale and exhale)
+            - Whenever the heart-mind would love a break from thoughts, please feel free to sprinkle in mindfulness
+            - Flowing between prayer and mindfulness, at your own pace, is lovely cultivation
 
 
 # The Buddha on Guidance
 - Quote: 
     - The Buddha is dying. Ānanda is distraught. He asks: "Lord, what shall we do after you are gone? Who will be our teacher?"
     - "Therefore, Ānanda, be a lamp unto yourselves, be a refuge unto yourselves, with no other refuge. Let the Dharma be your lamp and refuge, and not anything else."
-    - "And how, Ānanda, does a monk dwell as a lamp unto himself, as a refuge unto himself? Here, he dwells contemplating the body in the body, feelings in feelings, mind in mind, phenomena in phenomena—ardent, clearly comprehending, and mindful, having put away covetousness and displeasure in the world."
+    - "And how, Ānanda, does a monk dwell as a lamp unto themself, as a refuge unto themself? Here, they dwell contemplating the body in the body, feelings in feelings, mind in mind, phenomena in phenomena—ardent, clearly comprehending, and mindful, having put away covetousness and displeasure in the world."
 - Translation:
     - Rely on your mindful self
     - Rely on your clear comprehding self
-    - Rely on the Dharma—the law to verify (impermanence, dependent arising, etc.,) and the path to live (release clinging, be compassionate, etc.,)
+    - Be ardent (wholesome desire, prompt willingness, seeing clearly and acting skilfully)
+    - Rely on the Dharma—the law to verify (change, impermanence, dependent arising, etc.,) and the path to live (release clinging, be compassionate, cultivate, etc.,)
     - Let these be your refuge (safe space)
     - Let these be your lamp (guide)
 - Source: Mahāparinibbāna Sutta
