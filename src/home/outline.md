@@ -115,13 +115,12 @@
 - Quote: "It is by those who are free from greed, desire, fondness, thirst, passion, and craving for sensual pleasures... and for the body... that death is not feared."
 - Thoughts:
     - The person who fears death has not released their clinging to body, heart-mind, sensual pleasures and views (about the self, about what happens after death, etc.,)
-    - Passion here is unwholesome, a condition for suffering and better translated as:
+    - Passion as a modern translation is typically lovely, but in this 2,500 years ago context is unwholesome, a condition for suffering and better translated as:
         - Lust
         - Craving
         - Grasping
         - Demanding
-    - Fear is a symptom of clinging
-    - The Buddha is saying, ‘death is feared because of our clinging and that is a suffering condition that we can do something about’
+    - Fear is a symptom of clinging and the Buddha is saying, ‘death is feared because of our clinging and that is a suffering condition that we can do something about’
 - Source: Aṅguttara Nikāya
 
 
@@ -335,6 +334,20 @@
 - Meditation conditions peace
 
 
+# The Buddha on the Witness
+- Quote: "There is in the world no secret / of one who does a bad deed. You yourself know what is true and what is false! Alas! My friend, you the witness, look down upon your own goodness! How can you hide the bad that there is, in the self, from the self?”
+- Thoughts:
+    - We cannot hide our truth from ourself
+    - The verse ends with a question:
+        - "How can you hide the bad that there is, in the self, from the self?"
+        - We cannot
+        - The knowing is always there
+    - The witness is not a permanent self
+    - The witness is the knowing quality of awareness
+    - The witness is always present, that is one reason to act well and if we don't, we'll have a guilty conscience
+- Source: Ādhipateyya Sutta
+
+
 # Ethics
 - Ethics (noun) / Ethical action (verb) is deliberate conduct that is aligned with moral principles
 - Ethics prevents the suffering of remorse, guilt and social conflict
@@ -386,7 +399,7 @@
     - See body as body NOT as 'my body'
     - Release greed and displeasure (ethical action)
     - Be aware of what is happening now, without judgment and with discernment (mindfulness + clear comprehension)
-    - Be ardent (wholesome desire, prompt willingness, seeing clearly and acting well)
+    - Be ardent (wholesome desire, prompt willingness, seeing clearly and acting skilfully)
 - Thoughts: The operating manual for Mindfulness, Clear Comprehension and Ethics
 - Source: Satipaṭṭhāna Sutta
 
@@ -410,6 +423,27 @@
 - Clear Comprehension IS discerning because it sees cause and effect clearly without judgement
 
 
+# The Buddha on Reflection
+- Quote:
+    - "What do you think, Rāhula? What is a mirror for?"
+    - "For reflection, lord."
+    - "Even so, Rāhula, reflect on your actions before you do them, while you are doing them, and after you have done them."
+- Thoughts:
+    - Reflection Before Action:
+        - Before the action has consequences
+        - Pause, insert a gap between impulse and action, and in that gap, listen to the guide
+        - Intuitive guidance (inner wisdom)
+        - Conscience (guilty conscience, my conscience is telling me something, etc.,)
+    -  Reflection During Action:
+        - Present-moment clear comprehension
+        - Correcting in real time
+    - Reflection After Action:
+        - Retrospective learning
+        - Honest acknowledgment
+        - Course correction
+- Source: Ambalatthika-rāhulovāda Sutta
+
+
 # Defilements
 - Mental states that obscure the heart-mind
     - Greed
@@ -424,11 +458,12 @@
 # Tathāgatagarbha
 - Buddha-nature
 - When our heart-mind is quiet and defilements are suspended, what remains?
-    - A luminous, aware quality
-    - A heart-mind that is clear, bright and knowing
-- Invitation to verify this first-person
-    - By mindfully observing the impermanent, dependently arisen nature of all mental and physical phenomena, the obscurations that hide the Buddha-nature are gradually removed
-    - Mindfulness is the practice that reveals this innate potential
+    - A heart-mind that is clear and bright
+    - In the rock, there is gold
+- Mindfulness is the practice that reveals this innate potential
+    - Invitation to verify this first-person
+    - By mindfully observing the impermanent, dependently arisen nature of all mental and physical phenomena, the defilements that hide our Buddha-nature are gradually removed
+    
 
 
 # Mindfulness Practice
@@ -511,7 +546,7 @@
     - Aspiration and cultivation
     - Even this practice can become clinging, if we grasp at the serenity it produces
     - Even this practice can become clinging, if we grasp at the identity of being a "good practitioner"
-    - Even this practice can become clinging, if we do not see the loveliness (cultivation process) AND the impermanence (everything changes), together (emptiness perspective)
+    - Even this practice can become clinging, if we do not see the loveliness (cultivation process) AND the impermanence (everything changes), together (the emptiness perspective)
 - Source: Mahānāma Sutta
 
 
@@ -520,8 +555,7 @@
 - Translation:
     - Gratifying focus conditions craving
     - Craving conditions clinging
-- Thoughts:
-    - Gratifying thoughts can become clinging, if we do not see the loveliness (gratifying thoughts) and the impermanence (everything changes), together (emptiness perspective)
+- Thoughts: Gratifying thoughts can become clinging, if we do not see the loveliness (gratifying thoughts) and the impermanence (everything changes), together (the emptiness perspective)
 - Source: Pali Canon
 
 
@@ -542,21 +576,37 @@
 - The Buddha's prayer made beneath the Bodhi tree:
     - "I shall not rise from this seat until I attain awakening"
 - Recommended Prayer:
-    - "I am awakened"
-        - Think this on inhale
-        - This is a recognition of our innate potential
-            - Tathāgatagarbha
-            - In the rock, there is gold
-        - From the heart, imagine a Sun surrounding the body that is growing in size, brightness and intensity, as the inhale continues
-    - "All is impermanent"
-        - Think this on exhale
-        - This is a big realization, the inhale can feel empowering, the exhale can feel scary, to help with this, try this four step progression
-            - My Discordant Thoughts: All of these are impermanent, imagine them fading away as we exhale through them
-            - My Clinging: All of these are impermanent, imagine them fading away as we exhale through them
-            - Computer Restart: We know that restarting a computer is helpful, and even if everything fadded away, who's to know that all + you wouldn't come back rejuvinated
-            - Computer Shutdown: Once the idea of a Restart (full off + full on) is not painful, begin to open up to the idea that maybe even my conventional "I" may not come back in the next reboot
-        - With any given exhale, please feel free to savor any of the above four  
-    - Whenever the heart-mind would love a break from thoughts, sprinkle in mindfulness, be aware now
+    - On inhale think, "I Am Awakened"
+    - On exhale think, "All is Impermanent"
+    - Analysis:
+        - "I Am Awakened" is the recognition of our innate potential (Tathāgatagarbha) (In the rock, there is gold)
+            - Optional Visualization: From the heart, imagine a Sun surrounding the body that is growing in size, brightness and intensity, as the inhale continues
+        - "All is Impermanent" is a big realization. The inhale feels empowering, the exhale can feel scary but to help, please feel free to flow through this three step progression:
+            - My discordant thoughts are impermanent...
+                - Everything changes
+                - None of these thoughts lasts forever
+                - As I exhale, my discordant thoughts fade away
+            - My clinging is impermanent...
+                - Everything changes, including my clinging and my clinging fades away as I exhale
+            - Must "I" cling to eternal life?
+                - No
+                - All is impermanent
+                - As I exhale, I release my clinging, to eternal life
+        - Prayer is lovely, it's mentally stimulating and can also feel mentally taxing (e.g., thoughts on every inhale and exhale). Whenever the heart-mind would love a break from thoughts, sprinkle in mindfulness, be aware now
+
+
+# The Buddha on Guidance
+- Quote: 
+    - The Buddha is dying. Ānanda is distraught. He asks: "Lord, what shall we do after you are gone? Who will be our teacher?"
+    - "Therefore, Ānanda, be a lamp unto yourselves, be a refuge unto yourselves, with no other refuge. Let the Dharma be your lamp and refuge, and not anything else."
+    - "And how, Ānanda, does a monk dwell as a lamp unto himself, as a refuge unto himself? Here, he dwells contemplating the body in the body, feelings in feelings, mind in mind, phenomena in phenomena—ardent, clearly comprehending, and mindful, having put away covetousness and displeasure in the world."
+- Translation:
+    - Rely on your mindful self
+    - Rely on your clear comprehding self
+    - Rely on the Dharma—the law to verify (impermanence, dependent arising, etc.,) and the path to live (release clinging, be compassionate, etc.,)
+    - Let these be your refuge (safe space)
+    - Let these be your lamp (guide)
+- Source: Mahāparinibbāna Sutta
 
 
 # Budh
