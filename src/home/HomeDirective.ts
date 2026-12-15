@@ -3,7 +3,7 @@
 import { query } from '@onewhoknows/dom'
 import { HomeSearch } from '@src/home/HomeSearch'
 import type { Chapter } from '@src/home/home.types'
-import { HomScrollPersistance } from '@src/home/HomScrollPersistance'
+import { HomeScrollPersistance } from '@src/home/HomeScrollPersistance'
 
 
 export class HomeDirective {
@@ -37,7 +37,7 @@ export class HomeDirective {
     this.#bindDocumentClickListener()
     this.#bindIntersectionObserver()
 
-    new HomScrollPersistance(this.main, this.navList)
+    new HomeScrollPersistance(this.main, this.navList)
     this.search = new HomeSearch(chapters, this.home, this.searchInput, this.main, this.navList, this.cover)
   }
 

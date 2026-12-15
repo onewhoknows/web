@@ -1,4 +1,4 @@
-// web/src/index.tsx
+// web/src/index.ts
 
 import { Hono } from 'hono'
 import home from '@src/home/home.route'

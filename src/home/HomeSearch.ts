@@ -151,6 +151,7 @@ export class HomeSearch {
   #unhighlightAll() {
     const marks = this.#highlightedMarks
     if (marks.length === 0) return
+
     this.#highlightedMarks = []
 
     const parents = new Set<Node>()
@@ -159,7 +160,11 @@ export class HomeSearch {
       const m = marks[i]
       const p = m.parentNode
       if (!p) continue
-      while (m.firstChild) p.insertBefore(m.firstChild, m)
+
+      while (m.firstChild) {
+        p.insertBefore(m.firstChild, m)
+      }
+
       p.removeChild(m)
       parents.add(p)
     }
@@ -186,7 +191,6 @@ export class HomeSearch {
     for (let w = 0; w < words.length; w++) {
       const word = words[w]
       const wlen = word.length
-      if (!wlen) continue
 
       let from = 0
 

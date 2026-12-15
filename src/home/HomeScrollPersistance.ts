@@ -1,7 +1,7 @@
-// web/src/home/HomScrollPersistance.ts
+// web/src/home/HomeScrollPersistance.ts
 
 
-export class HomScrollPersistance {
+export class HomeScrollPersistance {
   stateKey = ''
   main: HTMLDivElement
   userInteracted = false

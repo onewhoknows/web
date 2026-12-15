@@ -3,3 +3,4 @@
 .directives
 node_modules
 src/home/outline.json
+vitest/coverage.json
