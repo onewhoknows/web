@@ -76,16 +76,31 @@ export class HomeDirective {
 
       if (this.searchToggle.contains(target)) {
         this.#setSearchVisibility(String(!Boolean(this.searchInput.dataset.isVisible === 'true')))
+        return
       }
 
       if (this.searchInputHide.contains(target)) {
-        this.#setSearchVisibility('false')
+        this.#setSearchVisibility(String(false))
+        return
       }
 
       if (this.navToggle.contains(target)) {
         const isVisible = this.home.dataset.isSidenavVisible === 'true'
         this.#setSidenavVisibility(String(!isVisible))
-        this.#setSearchVisibility('false')
+        return
+      }
+
+      if ((target as Element).closest('[data-scroll-to-top]')) {
+        // smooth scroll to top
+        this.main.scrollTo({ top: 0, behavior: "smooth" })
+
+        // hide sidenav
+        if (window.innerWidth < 780) this.#setSidenavVisibility(String(false))
+
+        // remove any hash in the url
+        const url = new URL(window.location.href)
+        url.hash = ''
+        history.replaceState(null, '', url.toString())
         return
       }
 

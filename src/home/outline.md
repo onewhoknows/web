@@ -1,4 +1,3 @@
-
 # Foundation
 - The Buddha did not ask for blind belief
 - The Buddha asked us to observe our experience and see if we can find anything permanent
@@ -430,10 +429,9 @@
     - "Even so, Rāhula, reflect on your actions before you do them, while you are doing them, and after you have done them."
 - Thoughts:
     - Reflection Before Action:
-        - Before the action has consequences
         - Pause, insert a gap between impulse and action, and in that gap, listen to the guide
-        - Intuitive guidance (inner wisdom)
-        - Conscience (guilty conscience, my conscience is telling me something, etc.,)
+        - Conscience (i.e., I have a guilty conscience, My conscience is telling me something, Let your conscience be your guide)
+        - Intuitive guidance (The flash of direct understanding that occurs when mindfulness and clear comprehension are sharp and unified)
     -  Reflection During Action:
         - Present-moment clear comprehension
         - Correcting in real time
@@ -606,11 +604,20 @@
     - "And how, Ānanda, does a monk dwell as a lamp unto themself, as a refuge unto themself? Here, they dwell contemplating the body in the body, feelings in feelings, mind in mind, phenomena in phenomena—ardent, clearly comprehending, and mindful, having put away covetousness and displeasure in the world."
 - Translation:
     - Rely on your mindful self
-    - Rely on your clear comprehding self
+    - Rely on your clear comprehending self
     - Be ardent (wholesome desire, prompt willingness, seeing clearly and acting skilfully)
-    - Rely on the Dharma—the law to verify (change, impermanence, dependent arising, etc.,) and the path to live (release clinging, be compassionate, cultivate, etc.,)
+    - Rely on the Dharma—the natural law to verify (change, impermanence, dependent arising, etc.,) and our personal path to live (release clinging, be compassionate, realize emptiness, etc.,)
     - Let these be your refuge (safe space)
     - Let these be your lamp (guide)
+- Thoughts:
+    - We all have needs (clarity, wisdom, guidance, etc.,) and the purpose of this outline is to provide these needs, but eventually and inevitably, we will all cultivate these with:
+        - The Dharma (natural law + personal path)
+        - Our mindful heart-mind
+        - Our clear comprehension
+        - Our ethical action
+        - Our conscience
+        - Our intuition
+        - & our cultivation practice (prayer + mindful meditation)
 - Source: Mahāparinibbāna Sutta
 
 

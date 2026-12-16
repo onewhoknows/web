@@ -3,12 +3,10 @@
 import { Hono } from 'hono'
 import { css, Style } from 'hono/css'
 import chapters from '@src/home/outline.json'
-import svgWheel from '@src/svg/wheel.html?raw'
 import svgClose from '@src/svg/close.html?raw'
 import { ChapterUL } from '@src/home/ChapterUL'
 import svgSearch from '@src/svg/search.html?raw'
 import { bindHome } from '@onewhoknows/directives/compiled'
-
 
 export default new Hono().get('/', (c) => {
   const description = 'An outline about The Buddha\'s teachings'
@@ -17,14 +15,14 @@ export default new Hono().get('/', (c) => {
     <>
       <title>One Who Knows · Home</title>
       <Style>{style}</Style>
+      <meta name="description" content={description} />
+      <meta property="og:description" content={description} />
       <meta property="og:url" content="https:/shastatrades.org" />
       <meta property="og:image" content="https://onewhoknows.org/og-home.webp" />
-      <meta property="og:description" content={description} />
-      <meta name="description" content={description} />
 
       <div data-directive={bindHome(chapters)} data-support-transition={false} data-is-sidenav-visible={false} data-is-visible={false} id="home">
         <button id="nav-toggle" type="button" aria-expanded="false" aria-controls="sidenav" aria-label="Toggle contents" >
-          <span dangerouslySetInnerHTML={{ __html: svgWheel }} aria-hidden="true" />
+          <img src="/logo.webp" />
         </button>
 
         <button id="search-toggle" type="button" aria-label="Search outline" data-is-input-visible={false} >
@@ -37,13 +35,13 @@ export default new Hono().get('/', (c) => {
           <span dangerouslySetInnerHTML={{ __html: svgClose }} aria-hidden="true" />
         </button>
 
-        <header id="cover-mini" aria-hidden="true">
-          <a href="#cover">One Who Knows</a>
+        <header id="cover-mini">
+          <button data-scroll-to-top type="button">One Who Knows</button>
         </header>
 
         <aside id="sidenav" aria-label="Outline sections navigation">
           <header>
-            <a data-sidenav-anchor href="#cover">Outline</a>
+            <button data-scroll-to-top type="button">Outline</button>
           </header>
           <ol class="no-scrollbar">
             {chapters.map((ch) => <>
@@ -132,7 +130,7 @@ const style = css`
       #nav-toggle {
         left: 0.93rem;
 
-        svg {
+        img {
           transform: rotate(-360deg);
         }
       }
@@ -191,17 +189,24 @@ const style = css`
       width: var(--btn-height);
       height: var(--btn-height);
       padding: 0;
-      background-color: var(--green-bg-color);
-      background-image: var(--green-bg-image);
       border: none;
+      outline: none;
       border-radius: 50%;
       cursor: pointer;
     }
 
     #nav-toggle {
-      svg {
+      background: transparent;
+
+      img {
+        width: 6rem;
         transition: transform var(--prop-transition);
       }
+    }
+
+    #search-toggle {
+      background-color: var(--green-bg-color);
+      background-image: var(--green-bg-image);
     }
 
     #search-input {
@@ -301,9 +306,16 @@ const style = css`
       transform: translateY(-100%);
       transition: var(--transition);
 
-      a {
+      button {
         color: white;
-        text-decoration: none;
+        outline: none;
+        border: none;
+        font-size: 2.4rem;
+        font-weight: 500;
+        padding: 0;
+        font-family: var(--font-family-eb);
+        cursor: pointer;
+        background: transparent;
       }
     }
 
@@ -320,16 +332,21 @@ const style = css`
 
       header {
         flex: 0 0 auto;
-        font-size: 120%;
-        letter-spacing: 0.3rem;
-        padding: 1.59rem 0 0 6.9rem;
-        font-weight: 500;
+        padding: 2.1rem 0 0 6.9rem;
         margin-bottom: var(--space-lite);
 
-        a {
-          color: #a8842c;
+        button {
+          color: var(--gold-text-color);
           text-decoration: none;
           text-transform: uppercase;
+          outline: none;
+          border: none;
+          font-size: 120%;
+          letter-spacing: 0.3rem;
+          font-weight: 500;
+          padding: 0;
+          font-family: var(--font-family-eb);
+          cursor: pointer;
         }
       }
 
@@ -366,14 +383,14 @@ const style = css`
               background-color: #e8dfc8;
             }
             &:focus-visible {
-              outline: 1px solid #a8842c;
+              outline: 1px solid var(--gold-text-color);
               outline-offset: 1px;
             }
             &::before {
               content: counter(nav);
               flex-shrink: 0;
               min-width: 2rem;
-              color: #a8842c;
+              color: var(--gold-text-color);
               font-variant-numeric: tabular-nums;
             }
           }
@@ -478,7 +495,7 @@ const style = css`
             top: 1.5rem;
             width: 0.9rem;
             height: 1px;
-            background-color: #a8842c;
+            background-color: var(--gold-text-color);
           }
 
           /* even depths (2, 4) → circle */
@@ -513,7 +530,7 @@ const style = css`
         text-align: center;
         color: #aebbb1;
         background-color: #1c2a26;
-        border-top: 2px solid #a8842c;
+        border-top: 2px solid var(--gold-text-color);
 
         .mark {
           margin: 0;

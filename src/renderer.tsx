@@ -33,6 +33,7 @@ export const style = css`
     --line-height: 1.5;
     --font-size: 1.86rem;
     --text-color: #0e1212;
+    --gold-text-color: #ca7b08;
 
     --space: 3rem;
     --space-lite: 1.5rem;
@@ -99,7 +100,7 @@ export const style = css`
       gap: 1.4rem;
       width: 100%;
       max-width: 22rem;
-      color: #a8842c;
+      color: var(--gold-text-color);
       &::before,
       &::after {
         content: "";
